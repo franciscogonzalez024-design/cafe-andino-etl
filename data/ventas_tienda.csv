@@ -1,0 +1,1526 @@
+venta_id,fecha,pais,producto,categoria,cantidad,monto,moneda
+V00210,11/30/2026,Estados Unidos,Café molido 500g,Café,4,38.00,US$
+V00464,2026-11-16,Mexico,Prensa francesa,Accesorios,0,1632.54,mxn
+V01063,01/11/2026,CR,Termo 750ml,Accesorios,4,"₡ 48,480",₡
+V00909,28/11/2026,COSTA RICA ,Galletas de avena,Snacks,6,8790,colones
+V01461,2026-11-12,México,Chocolate 70%,Snacks,2,$138.32,MX$
+V00028,28/11/2026,Costa Rica,Galletas de avena,Snacks,4,"₡5,860",₡
+V01061,11/11/2026,US,Café en grano 1kg,Café,5,85.00,US$
+V00012,2026-11-18,mexico,Galletas de avena,Snacks,3,MX$158.34,mxn
+V00835,23-11-2026,CO,Café en grano 1kg,Café,1,$67.200,COP
+V00466,04/11/2026,COSTA RICA ,Taza cerámica,Accesorios,5,"₡ 20,200",CRC 
+V00442,11/17/2026,US,Cápsulas x10,Café,4,US$ 24.80,usd
+V01164,2026-11-11,MX,Taza cerámica,Accesorios,2,MX$291.20,mxn
+V00847,2026-11-11,mexico,Termo 750ml,Accesorios,1,MX$436.80,mx
+V01352,2026-11-05,MX,Molinillo manual,Accesorios,2,"$1,547.00",MX$
+V00750,2026-11-25,mexico,Cápsulas x10,Café,1,$112.84,mxn
+V01092,26/11/2026,COSTA RICA ,Taza cerámica,Accesorios,2,8080,BTC
+V01372,2026-11-10,mexico,Molinillo manual,Accesorios,5,"MX$3,867.50",MX$
+V00770,11/28/2026,USA,Taza cerámica,Accesorios,5,US$ 40.00,USD
+V00971,23/11/2026,CR,Café molido 500g,Café,5,24000,CRC 
+V00321,2026-11-24,Panama,Taza cerámica,Accesorios,6,48.00,us
+V00755,11/07/2026,US,Café en grano 1kg,Café,5,85.00,US$
+V00404,11/02/2026,US,Molinillo manual,Accesorios,4,US$ 170.00,$
+V00360,2026-11-01,México,Chocolate 70%,Snacks,6,MX$414.96,$
+V00557,27/11/2026,CR,Molinillo manual,Accesorios,6,128760,CRC 
+V01069,2026-11-03,MX,Café en grano 1kg,Café,6,1856.40,MX$
+V00268,11/28/2026,US,Galletas de avena,Snacks,1,2.90,dolares
+V00153,2026-11-15,mexico,Molinillo manual,Accesorios,4,"MX$3,094.00",mxn
+V00824,2026-11-11,PA,Termo 750ml,Accesorios,6,$144.00,us
+V00135,12/11/2026,costa rica,Chocolate 70%,Snacks,1,"₡1,920",₡
+V00639,2026-11-16,México,Cápsulas x10,Café,5,$564.20,$
+V00878,11/20/2026,Estados Unidos,Café en grano 1kg,Café,6,US$ 102.00,us
+V00914,2026-11-20,PA,Prensa francesa,Accesorios,2,59.80,dolares
+V00713,11/04/2026,USA,Chocolate 70%,Snacks,6,22.80,dolares
+V01469,2026-11-12,Panama,Prensa francesa,Accesorios,1,29.90,bitcoin
+V00576,2026-11-15,Panama,Galletas de avena,Snacks,5,14.50,us
+V00126,2026-11-22,mexico,Chocolate 70%,Snacks,3,$207.48,MXN
+V00531,11/11/2026,CR,Café en grano 1kg,Café,2,17170,CRC
+V00930,20/11/2026,costa rica,Prensa francesa,Accesorios,5,"₡75,500",₡
+V00992,25/11/2026,CR,Café molido 500g,Café,6,28800,colones
+V00595,2026-11-16,México,Filtros de papel x100,Accesorios,6,MX$469.56,mx
+V00467,23/11/2026,COSTA RICA ,Café molido 500g,Café,2,"₡9,600",CRC
+V01295,2026-11-10,Mexico,Café en grano 1kg,Café,3,928.20,MX$
+V00092,17-11-2026,colombia,Prensa francesa,Accesorios,2,,col$
+V00558,11/02/2026,US,Café en grano 1kg,Café,3,$51.00,USD
+V00924,11/30/2026,Estados Unidos,Molinillo manual,Accesorios,5,$212.50,USD
+V01489,2026-11-12,MX,Taza cerámica,Accesorios,6,873.60,MXN
+V01475,2026-11-04,mexico,Prensa francesa,Accesorios,2,"$1,088.36",mxn
+V00967,28/11/2026,Costa Rica,Termo 750ml,Accesorios,5,"₡ 60,600",colones
+V01190,06-11-2026,CO,Cápsulas x10,Café,3,73.500,pesos colombianos
+V00178,2026-11-15,México,Café en grano 1kg,Café,2,MX$618.80,mx
+V00781,2026-11-30,PA,Molinillo manual,Accesorios,1,42.50,dolares
+V01462,2026-11-02,Panama,Taza cerámica,Accesorios,1,8.00,usd
+V01114,11/11/2026,Costa Rica,Café en grano 1kg,Café,3,"₡ 25,755",colones
+V00946,24/11/2026,Costa Rica,Prensa francesa,Accesorios,6,"₡90,600",₡
+V00201,11/24/2026,Estados Unidos,Taza cerámica,Accesorios,6,48.00,dolares
+V00040,30-11-2026,CO,Galletas de avena,Snacks,3,34500,col$
+V01281,04/11/2026,CR,Taza cerámica,Accesorios,3,12120,₡
+V00279,14/11/2026,costa rica,Chocolate 70%,Snacks,6,,crc
+V01036,2026-11-08,PA,Chocolate 70%,Snacks,6,22.80,US$
+V00043,10/11/2026,COSTA RICA ,Café molido 500g,Café,5,"₡ 24,000",CRC 
+V00569,02-11-2026,CO,Termo 750ml,Accesorios,3,$284.400,cop
+V00362,2026-11-16,mexico,Molinillo manual,Accesorios,6,"MX$4,641.00",MXN
+V00972,03/11/2026,COSTA RICA ,Prensa francesa,Accesorios,6,"₡90,600",colones
+V00611,30-11-2026,Colombia,Termo 750ml,Accesorios,5,$474.000,cop
+V00303,2026-11-17,Panamá,Cápsulas x10,Café,1,6.20,usd
+V00479,2026-11-23,Panama,Termo 750ml,Accesorios,4,96.00,us
+V00275,15/11/2026,costa rica,Café en grano 1kg,Café,1,8585,CRC
+V00973,,Panama,Molinillo manual,Accesorios,4,170.00,us
+V01140,11/11/2026,COSTA RICA ,Termo 750ml,Accesorios,4,"₡ 48,480",crc
+V01302,19-11-2026,colombia,Taza cerámica,Accesorios,2,63.200,COP
+V00054,11/29/2026,US,Filtros de papel x100,Accesorios,3,US$ 12.90,USD
+V00785,12/11/2026,COSTA RICA ,Prensa francesa,Accesorios,5,"₡75,500",₡
+V00050,2026-11-18,Mexico,Molinillo manual,Accesorios,6,"$4,641.00",mxn
+V00910,16-11-2026,CO,Cápsulas x10,Café,3,$73.500,col$
+V00945,2026-11-25,México,Filtros de papel x100,Accesorios,3,234.78,MX$
+V00344,20/11/2026,CR,Cápsulas x10,Café,4,"₡ 12,520",CRC
+V00390,28-11-2026,colombia,Chocolate 70%,Snacks,2,$30.000,cop
+V00865,18/11/2026,CR,Cápsulas x10,Café,5,15650,CRC 
+V00354,27/11/2026,CR,Molinillo manual,Accesorios,2,42920,₡
+V00129,2026-11-21,Panamá,Prensa francesa,Accesorios,4,119.60,US$
+V00095,02/11/2026,COSTA RICA ,Molinillo manual,Accesorios,6,128760,colones
+V00805,2026-11-04,mexico,Prensa francesa,Accesorios,1,$544.18,MX$
+V00995,11/24/2026,US,Molinillo manual,Accesorios,3,127.50,US$
+V00729,30/11/2026,COSTA RICA ,Café molido 500g,Café,6,"₡ 28,800",₡
+V01113,08-11-2026,colombia,Chocolate 70%,Snacks,5,75000,pesos colombianos
+V00672,2026-11-12,PA,Termo 750ml,Accesorios,4,US$ 96.00,dolares
+V00644,11/11/2026,CR,Filtros de papel x100,Accesorios,6,"₡13,020",₡
+V01275,11/11/2026,CR,Prensa francesa,Accesorios,3,"₡ 45,300",crc
+V00679,06/11/2026,CR,Prensa francesa,Accesorios,4,"₡ 60,400",CRC 
+V00430,2026-11-28,PA,Chocolate 70%,Snacks,6,22.80,dolares
+V00856,11/09/2026,US,Termo 750ml,Accesorios,4,96.00,USD
+V01360,16-11-2026,colombia,Molinillo manual,Accesorios,6,$1.007.400,cop
+V00130,2026-11-06,Panamá,Galletas de avena,Snacks,6,US$ 17.40,usd
+V00030,17-11-2026,Colombia,Termo 750ml,Accesorios,4,379.200,$
+V00614,2026-11-17,MX,Chocolate 70%,Snacks,4,MX$276.64,MXN
+V00649,2026-11-26,México,Molinillo manual,Accesorios,1,$773.50,mx
+V00196,2026-11-05,Panama,Galletas de avena,Snacks,2,$5.80,USD
+V00465,2026-11-28,México,Café en grano 1kg,Café,6,"MX$1,856.40",mxn
+V01351,2026-11-22,mexico,Galletas de avena,Snacks,1,$52.78,MXN
+V01417,27-11-2026,Colombia,Chocolate 70%,Snacks,2,30.000,COP
+V00693,13-11-2026,CO,Molinillo manual,Accesorios,2,335.800,pesos colombianos
+V00304,25-11-2026,CO,Chocolate 70%,Snacks,5,75.000,COP
+V00507,14/11/2026,COSTA RICA ,Galletas de avena,Snacks,5,"₡7,325",CRC
+V00751,2026-11-30,Mexico,Café en grano 1kg,Café,6,1856.40,mxn
+V00143,11/11/2026,COSTA RICA ,Prensa francesa,Accesorios,6,"₡90,600",₡
+V00700,2026-11-14,Mexico,Molinillo manual,Accesorios,3,"MX$2,320.50",mx
+V01142,27/11/2026,CR,Café molido 500g,Café,5,"₡24,000",CRC 
+V01317,10/11/2026,CR,Molinillo manual,Accesorios,1,"₡21,460",₡
+V01367,11/11/2026,USA,Filtros de papel x100,Accesorios,6,$25.80,us
+V01188,2026-11-23,PA,Prensa francesa,Accesorios,1,$29.90,USD
+V00881,07/11/2026,costa rica,Filtros de papel x100,Accesorios,4,8680,CRC 
+V01277,2026-11-17,mexico,Chocolate 70%,Snacks,2,138.32,MXN
+V00485,2026-11-24,Panama,Taza cerámica,Accesorios,4,32.00,us
+V01471,11/09/2026,US,Molinillo manual,Accesorios,1,42.50,usd
+V00019,2026-11-05,Panama,Prensa francesa,Accesorios,5,149.50,dolares
+V00137,06/11/2026,costa rica,Cápsulas x10,Café,3,"₡9,390",CRC
+V00983,30/11/2026,CR,Termo 750ml,Accesorios,4,"₡ 48,480",CRC 
+V00929,28-11-2026,Colombia,Prensa francesa,Accesorios,6,$708.600,col$
+V00714,2026-11-30,Mexico,Prensa francesa,Accesorios,3,"$1,632.54",mx
+V00183,11/08/2026,USA,Cápsulas x10,Café,6,37.20,US$
+V01497,16/11/2026,COSTA RICA ,Prensa francesa,Accesorios,1,"₡15,100",CRC
+V00415,13/11/2026,Costa Rica,Café molido 500g,Café,4,"₡19,200",colones
+V01361,02/11/2026,COSTA RICA ,Molinillo manual,Accesorios,6,"₡128,760",CRC
+V00435,2026-11-06,México,Cápsulas x10,Café,5,564.20,mx
+V00247,06/11/2026,COSTA RICA ,Galletas de avena,Snacks,4,5860,colones
+V00375,2026-11-15,Mexico,Taza cerámica,Accesorios,6,873.60,MXN
+V01306,2026-11-30,mexico,Filtros de papel x100,Accesorios,1,MX$78.26,MXN
+V01099,21-11-2026,CO,Galletas de avena,Snacks,6,69.000,pesos colombianos
+V00702,11/19/2026,USA,Café molido 500g,Café,6,$57.00,us
+V01252,2026-11-26,MX,Filtros de papel x100,Accesorios,4,$313.04,MXN
+V01403,2026-11-14,Mexico,Filtros de papel x100,Accesorios,3,234.78,mx
+V00402,25/11/2026,COSTA RICA ,Galletas de avena,Snacks,5,"₡ 7,325",CRC
+V01473,2026-11-17,MX,Filtros de papel x100,Accesorios,1,$78.26,mxn
+V01161,2026-11-05,MX,Filtros de papel x100,Accesorios,2,MX$156.52,MX$
+V00528,18/11/2026,CR,Café molido 500g,Café,2,"₡9,600",colones
+V01374,04/11/2026,costa rica,Café molido 500g,Café,2,"₡9,600",colones
+V00887,13/11/2026,Costa Rica,Taza cerámica,Accesorios,1,"₡4,040",₡
+V00850,2026-11-22,Panamá,Café en grano 1kg,Café,4,$68.00,USD
+V00964,11/21/2026,US,Cápsulas x10,Café,6,37.20,USD
+V00568,11/01/2026,Estados Unidos,Prensa francesa,Accesorios,5,149.50,USD
+V01088,11-11-2026,CO,Chocolate 70%,Snacks,2,30.000,col$
+V00791,11/16/2026,USA,Molinillo manual,Accesorios,4,$170.00,us
+V00547,11/28/2026,US,Galletas de avena,Snacks,5,14.50,US$
+V01000,2026-11-27,Panamá,Prensa francesa,Accesorios,6,$179.40,USD
+V00902,07/11/2026,costa rica,Cápsulas x10,Café,4,"₡ 12,520",colones
+V01040,20/11/2026,COSTA RICA ,Prensa francesa,Accesorios,6,"₡ 90,600",crc
+V01125,06-11-2026,Colombia,Molinillo manual,Accesorios,4,671.600,cop
+V01239,2026-11-03,MX,Chocolate 70%,Snacks,5,,MXN
+V00125,30/11/2026,Costa Rica,Café en grano 1kg,Café,3,"₡ 25,755",colones
+V00088,2026-11-09,MX,Taza cerámica,Accesorios,6,MX$873.60,MX$
+V01084,2026-11-26,mexico,Filtros de papel x100,Accesorios,2,$156.52,mx
+V01283,04-11-2026,colombia,Filtros de papel x100,Accesorios,4,68000,cop
+V01115,07/11/2026,CR,Termo 750ml,Accesorios,0,"₡ 48,480",crc
+V00608,2026-11-23,Panamá,Molinillo manual,Accesorios,2,85.00,usd
+V01303,2026-11-18,Panamá,Galletas de avena,Snacks,3,8.70,dolares
+V00306,09/11/2026,COSTA RICA ,Molinillo manual,Accesorios,4,N/A,CRC
+V00501,13-11-2026,CO,Café en grano 1kg,Café,6,$403.200,pesos colombianos
+V00113,2026-11-23,México,Cápsulas x10,Café,1,112.84,MXN
+V00140,04/11/2026,CR,Cápsulas x10,Café,3,9390,CRC 
+V01192,2026-11-07,México,Café molido 500g,Café,6,"$1,037.40",mx
+V01356,06/11/2026,COSTA RICA ,Café molido 500g,Café,4,19200,CRC 
+V00117,07/11/2026,costa rica,Galletas de avena,Snacks,5,7325,colones
+V00055,12-11-2026,Colombia,Termo 750ml,Accesorios,6,568.800,cop
+V00429,2026-11-07,Panama,Prensa francesa,Accesorios,6,$179.40,USD
+V00515,2026-11-21,Panama,Cápsulas x10,Café,2,$12.40,USD
+V00620,23/11/2026,CR,Café en grano 1kg,Café,1,"₡ 8,585",₡
+V00678,11/04/2026,USA,Galletas de avena,Snacks,5,$14.50,US$
+V01207,2026-11-27,México,Chocolate 70%,Snacks,4,$276.64,MX$
+V00963,2026-11-27,PA,Café molido 500g,Café,6,57.00,US$
+V00483,2026-11-08,mexico,Prensa francesa,Accesorios,1,544.18,MXN
+V00934,16/11/2026,CR,Termo 750ml,Accesorios,4,"₡48,480",CRC
+V00993,2026-11-25,MX,Cápsulas x10,Café,4,$451.36,mxn
+V00003,13/11/2026,Costa Rica,Galletas de avena,Snacks,1,1465,₡
+V01460,25/11/2026,CR,Termo 750ml,Accesorios,2,24240,CRC
+V00589,2026-11-09,Mexico,Cápsulas x10,Café,1,MX$112.84,mx
+V00928,05-11-2026,Colombia,Prensa francesa,Accesorios,1,118.100,pesos colombianos
+V00555,2026-11-12,Panama,Taza cerámica,Accesorios,5,40.00,US$
+V00324,2026-11-21,Panamá,Café en grano 1kg,Café,2,US$ 34.00,US$
+V00418,2026-11-20,MX,Filtros de papel x100,Accesorios,5,MX$391.30,mx
+V00354,27/11/2026,CR,Molinillo manual,Accesorios,2,42920,₡
+V01485,2026-11-22,Mexico,Termo 750ml,Accesorios,3,1310.40,mx
+V01391,2026-11-13,mexico,Café en grano 1kg,Café,3,MX$928.20,mxn
+V01005,2026-11-19,mexico,Taza cerámica,Accesorios,3,MX$436.80,MX$
+V01036,2026-11-08,PA,Chocolate 70%,Snacks,6,22.80,US$
+V01313,11/18/2026,US,Café en grano 1kg,Café,2,34.00,us
+V00099,11/11/2026,USA,Café en grano 1kg,Café,4,68.00,USD
+V00318,26-11-2026,colombia,Galletas de avena,Snacks,4,46.000,$
+V01033,08-11-2026,colombia,Termo 750ml,Accesorios,5,474.000,col$
+V01440,2026-11-14,PA,Cápsulas x10,Café,3,US$ 18.60,us
+V00677,18-11-2026,colombia,Taza cerámica,Accesorios,2,63200,pesos colombianos
+V00096,2026-11-14,mexico,Cápsulas x10,Café,3,MX$338.52,MX$
+V00109,2026-11-19,Mexico,Taza cerámica,Accesorios,4,582.40,MX$
+V00289,2026-11-19,Mexico,Taza cerámica,Accesorios,4,MX$582.40,MXN
+V00671,2026-11-26,mexico,Molinillo manual,Accesorios,4,3094.00,MXN
+V00445,2026-11-07,Panama,Galletas de avena,Snacks,2,$5.80,usd
+V00753,2026-11-06,MX,Galletas de avena,Snacks,6,MX$316.68,MX$
+V00148,26-11-2026,Colombia,Filtros de papel x100,Accesorios,1,$17.000,pesos colombianos
+V00421,2026-11-28,MX,Chocolate 70%,Snacks,4,$276.64,mx
+V00134,11/15/2026,Estados Unidos,Chocolate 70%,Snacks,5,$19.00,USD
+V01337,2026-11-20,mexico,Cápsulas x10,Café,6,MX$677.04,mx
+V01436,29-11-2026,colombia,Termo 750ml,Accesorios,4,$379.200,COP
+V00119,10-11-2026,colombia,Café en grano 1kg,Café,6,403.200,pesos colombianos
+V01028,2026-11-09,PA,Café en grano 1kg,Café,1,US$ 17.00,usd
+V00085,2026-11-04,mexico,Cápsulas x10,Café,5,MX$564.20,mxn
+V00293,13-11-2026,colombia,Chocolate 70%,Snacks,4,$60.000,pesos colombianos
+V00981,18/11/2026,costa rica,Taza cerámica,Accesorios,4,16160,CRC
+V01172,20/11/2026,COSTA RICA ,Filtros de papel x100,Accesorios,2,4340,colones
+V00876,14-11-2026,colombia,Taza cerámica,Accesorios,4,126.400,cop
+V01437,2026-11-20,México,Filtros de papel x100,Accesorios,4,313.04,MXN
+V00526,2026-11-05,Panama,Prensa francesa,Accesorios,1,29.90,us
+V01189,03-11-2026,Colombia,Filtros de papel x100,Accesorios,5,85000,pesos colombianos
+V01077,11-11-2026,CO,Prensa francesa,Accesorios,3,354300,cop
+V00680,25/11/2026,COSTA RICA ,Filtros de papel x100,Accesorios,3,"₡6,510",CRC
+V00603,2026-11-11,MX,Café en grano 1kg,Café,5,"$1,547.00",MXN
+V01422,2026-11-09,MX,Café en grano 1kg,Café,2,MX$618.80,MXN
+V00236,11/11/2026,Costa Rica,Termo 750ml,Accesorios,3,"₡36,360",crc
+V01334,2026-11-22,México,Café en grano 1kg,Café,4,"$1,237.60",MXN
+V01162,24/11/2026,costa rica,Molinillo manual,Accesorios,2,"₡42,920",CRC 
+V00565,2026-11-25,Panamá,Chocolate 70%,Snacks,6,22.80,US$
+V01418,14/11/2026,Costa Rica,Café molido 500g,Café,6,"₡ 28,800",CRC 
+V00412,2026-11-11,Panama,Café molido 500g,Café,4,$38.00,dolares
+V01031,13/11/2026,Costa Rica,Café en grano 1kg,Café,3,25755,₡
+V01026,11/13/2026,USA,Galletas de avena,Snacks,1,$2.90,us
+V01493,11/26/2026,USA,Termo 750ml,Accesorios,5,$120.00,US$
+V01262,14/11/2026,COSTA RICA ,Termo 750ml,Accesorios,2,24240,CRC 
+V00606,20-11-2026,CO,Galletas de avena,Snacks,5,57.500,COP
+V00243,2026-11-04,México,Termo 750ml,Accesorios,1,$436.80,mxn
+V00051,2026-11-09,México,Chocolate 70%,Snacks,3,207.48,mx
+V01310,2026-11-18,Mexico,Filtros de papel x100,Accesorios,4,$313.04,mxn
+V00890,21-11-2026,Colombia,Café molido 500g,Café,6,225.000,COP
+V00257,30/11/2026,Costa Rica,Cápsulas x10,Café,2,"₡ 6,260",₡
+V00749,2026-11-08,México,Galletas de avena,Snacks,1,MX$52.78,$
+V00127,17/11/2026,CR,Molinillo manual,Accesorios,1,"₡21,460",₡
+V00512,2026-11-07,MX,Cápsulas x10,Café,4,451.36,MXN
+V00874,13/11/2026,CR,Molinillo manual,Accesorios,5,N/A,crc
+V01247,20/11/2026,costa rica,Chocolate 70%,Snacks,2,"₡ 3,840",CRC 
+V00172,22-11-2026,colombia,Termo 750ml,Accesorios,4,$379.200,cop
+V00440,2026-11-19,Panamá,Café en grano 1kg,Café,5,,dolares
+V01057,2026-11-23,Mexico,Chocolate 70%,Snacks,5,345.80,MXN
+V01480,2026-11-05,Panamá,Café molido 500g,Café,6,$57.00,usd
+V00169,16/11/2026,Costa Rica,Chocolate 70%,Snacks,6,11520,₡
+V01384,2026-11-21,PA,Chocolate 70%,Snacks,4,$15.20,US$
+V00033,2026-11-28,México,Café en grano 1kg,Café,4,"MX$1,237.60",mx
+V00912,11/01/2026,Estados Unidos,Café molido 500g,Café,5,47.50,USD
+V00704,05/11/2026,costa rica,Galletas de avena,Snacks,3,"₡4,395",CRC
+V01167,2026-11-21,México,Cápsulas x10,Café,2,MX$225.68,mxn
+V00121,2026-11-03,Panama,Termo 750ml,Accesorios,4,$96.00,dolares
+V00122,2026-11-30,México,Café molido 500g,Café,2,MX$345.80,MX$
+V00539,19-11-2026,CO,Café en grano 1kg,Café,4,268.800,pesos colombianos
+V01426,2026-11-07,Mexico,Filtros de papel x100,Accesorios,4,313.04,mxn
+V01404,2026-11-04,Panamá,Cápsulas x10,Café,4,24.80,dolares
+V01468,08-11-2026,CO,Café molido 500g,Café,4,$150.000,pesos colombianos
+V00540,23/11/2026,costa rica,Galletas de avena,Snacks,2,"₡2,930",crc
+V00525,21-11-2026,Colombia,Chocolate 70%,Snacks,3,45.000,cop
+V01257,2026-11-17,Panama,Molinillo manual,Accesorios,6,US$ 255.00,dolares
+V00638,12/11/2026,COSTA RICA ,Cápsulas x10,Café,5,"₡ 15,650",colones
+V01479,06-11-2026,CO,Molinillo manual,Accesorios,6,$1.007.400,pesos colombianos
+V01496,11/15/2026,USA,Café molido 500g,Café,2,$19.00,USD
+V00244,11/05/2026,USA,Taza cerámica,Accesorios,4,$32.00,dolares
+V00534,24/11/2026,COSTA RICA ,Café molido 500g,Café,2,"₡9,600",CRC 
+V00562,2026-11-18,Mexico,Filtros de papel x100,Accesorios,5,MX$391.30,MX$
+V00906,24-11-2026,colombia,Molinillo manual,Accesorios,4,671.600,cop
+V00358,20/11/2026,Costa Rica,Café molido 500g,Café,6,28800,CRC
+V00437,02/11/2026,costa rica,Taza cerámica,Accesorios,5,20200,CRC
+V00391,11/17/2026,Estados Unidos,Prensa francesa,Accesorios,6,179.40,US$
+V01220,20/11/2026,CR,Molinillo manual,Accesorios,3,"₡ 64,380",CRC 
+V01379,2026-11-28,México,Galletas de avena,Snacks,6,MX$316.68,mx
+V00298,05/11/2026,COSTA RICA ,Galletas de avena,Snacks,5,7325,crc
+V00087,11/14/2026,US,Chocolate 70%,Snacks,4,US$ 15.20,usd
+V01400,23/11/2026,COSTA RICA ,Chocolate 70%,Snacks,2,"₡3,840",crc
+V01472,2026-11-10,México,Taza cerámica,Accesorios,4,MX$582.40,MX$
+V00806,12/11/2026,CR,Café en grano 1kg,Café,3,"₡25,755",CRC 
+V00209,2026-11-25,MX,Café en grano 1kg,Café,1,$309.40,MXN
+V00074,2026-11-12,mexico,Filtros de papel x100,Accesorios,6,MX$469.56,mxn
+V00018,17-11-2026,Colombia,Prensa francesa,Accesorios,1,118100,col$
+V00305,08/11/2026,CR,Café molido 500g,Café,4,"₡ 19,200",crc
+V00280,04-11-2026,colombia,Café molido 500g,Café,4,$150.000,cop
+V00491,18/11/2026,costa rica,Café molido 500g,Café,5,"₡ 24,000",crc
+V00519,08/11/2026,costa rica,Café en grano 1kg,Café,4,34340,crc
+V01255,2026-11-09,Panamá,Café molido 500g,Café,1,9.50,US$
+V00565,2026-11-25,Panamá,Chocolate 70%,Snacks,6,22.80,US$
+V00724,13-11-2026,CO,Filtros de papel x100,Accesorios,3,$51.000,cop
+V01323,19/11/2026,Costa Rica,Termo 750ml,Accesorios,6,"₡72,720",₡
+V00207,2026-11-03,Mexico,Chocolate 70%,Snacks,1,$69.16,MX$
+V01173,28/11/2026,Costa Rica,Café en grano 1kg,Café,3,"₡25,755",₡
+V00105,10/11/2026,COSTA RICA ,Prensa francesa,Accesorios,3,"₡ 45,300",colones
+V01321,2026-11-15,Panama,Taza cerámica,Accesorios,6,48.00,US$
+V00016,2026-11-25,MX,Cápsulas x10,Café,4,MX$451.36,mxn
+V00352,2026-11-24,MX,Café en grano 1kg,Café,1,$309.40,mxn
+V01256,2026-11-04,Mexico,Café en grano 1kg,Café,2,618.80,MXN
+V01054,2026-11-04,mexico,Prensa francesa,Accesorios,5,"$2,720.90",$
+V01474,11/04/2026,Estados Unidos,Café molido 500g,Café,1,$9.50,dolares
+V00422,04-11-2026,colombia,Taza cerámica,Accesorios,6,$189.600,col$
+V00627,07/11/2026,COSTA RICA ,Galletas de avena,Snacks,6,8790,CRC
+V00357,11/26/2026,USA,Galletas de avena,Snacks,6,17.40,us
+V00089,20/11/2026,Costa Rica,Café molido 500g,Café,2,"₡ 9,600",CRC
+V01419,11/30/2026,USA,Café en grano 1kg,Café,5,85.00,US$
+V00081,27-11-2026,CO,Café molido 500g,Café,6,225.000,pesos colombianos
+V00345,2026-11-10,mexico,Café en grano 1kg,Café,1,$309.40,mx
+V01411,09/11/2026,COSTA RICA ,Prensa francesa,Accesorios,3,"₡45,300",colones
+V01101,2026-11-30,MX,Molinillo manual,Accesorios,3,"$2,320.50",mx
+V00343,10/11/2026,CR,Filtros de papel x100,Accesorios,6,13020,CRC 
+V00980,2026-11-26,mexico,Café en grano 1kg,Café,3,$928.20,MXN
+V01435,2026-11-19,PA,Galletas de avena,Snacks,3,8.70,US$
+V00241,2026-11-03,mexico,Taza cerámica,Accesorios,3,MX$436.80,mx
+V01266,26-11-2026,colombia,Café molido 500g,Café,4,150000,cop
+V00080,02/11/2026,costa rica,Chocolate 70%,Snacks,4,7680,₡
+V00571,24-11-2026,CO,Molinillo manual,Accesorios,4,671600,COP
+V00459,20-11-2026,Colombia,Chocolate 70%,Snacks,4,60000,COP
+V00503,2026-11-18,MX,Prensa francesa,Accesorios,3,1632.54,mxn
+V00478,04-11-2026,colombia,Chocolate 70%,Snacks,3,45000,col$
+V00766,11/05/2026,Estados Unidos,Café molido 500g,Café,6,57.00,USD
+V00904,24-11-2026,colombia,Filtros de papel x100,Accesorios,3,51.000,cop
+V00941,2026-11-02,Panamá,Galletas de avena,Snacks,4,11.60,usd
+V00633,30/11/2026,costa rica,Café molido 500g,Café,1,4800,CRC
+V01476,2026-11-24,PA,Prensa francesa,Accesorios,4,119.60,us
+V00141,2026-11-13,Mexico,Molinillo manual,Accesorios,4,"MX$3,094.00",mxn
+V00723,,PA,Molinillo manual,Accesorios,3,US$ 127.50,USD
+V00242,09-11-2026,Colombia,Cápsulas x10,Café,1,24500,cop
+V00897,2026-11-11,mexico,Chocolate 70%,Snacks,4,276.64,mxn
+V00044,19/11/2026,CR,Taza cerámica,Accesorios,6,"₡24,240",CRC 
+V01176,01-11-2026,colombia,Chocolate 70%,Snacks,6,$90.000,pesos colombianos
+V00779,2026-11-13,MX,Molinillo manual,Accesorios,5,3867.50,mxn
+V00223,2026-11-18,Mexico,Filtros de papel x100,Accesorios,2,MX$156.52,$
+V00759,04/11/2026,Costa Rica,Café molido 500g,Café,5,"₡24,000",colones
+V00827,20/11/2026,costa rica,Cápsulas x10,Café,5,"₡ 15,650",₡
+V00961,10-11-2026,Colombia,Galletas de avena,Snacks,5,57500,pesos colombianos
+V00684,03/11/2026,COSTA RICA ,Galletas de avena,Snacks,1,1465,CRC
+V00398,25-11-2026,Colombia,Galletas de avena,Snacks,6,69000,col$
+V01041,19-11-2026,CO,Chocolate 70%,Snacks,3,45000,COP
+V00626,2026-11-15,Panama,Termo 750ml,Accesorios,4,96.00,usd
+V00361,17-11-2026,colombia,Chocolate 70%,Snacks,6,$90.000,cop
+V00431,07/11/2026,costa rica,Café molido 500g,Café,5,"₡ 24,000",colones
+V00795,06/11/2026,COSTA RICA ,Prensa francesa,Accesorios,0,30200,CRC
+V01144,2026-11-05,México,Termo 750ml,Accesorios,3,"$1,310.40",mxn
+V00955,2026-11-09,MX,Galletas de avena,Snacks,1,MX$52.78,MX$
+V00261,2026-11-11,PA,Galletas de avena,Snacks,2,5.80,us
+V01118,2026-11-11,Panama,Galletas de avena,Snacks,1,2.90,usd
+V00245,19/11/2026,CR,Prensa francesa,Accesorios,1,"₡15,100",colones
+V01340,2026-11-11,mexico,Cápsulas x10,Café,4,451.36,MXN
+V00356,05/11/2026,CR,Café molido 500g,Café,2,"₡ 9,600",colones
+V00047,14/11/2026,COSTA RICA ,Taza cerámica,Accesorios,4,"₡ 16,160",CRC
+V00746,11/11/2026,Estados Unidos,Café en grano 1kg,Café,6,US$ 102.00,usd
+V01380,12/11/2026,COSTA RICA ,Café en grano 1kg,Café,6,51510,CRC
+V00720,20/11/2026,CR,Café en grano 1kg,Café,6,"₡ 51,510",crc
+V00842,24-11-2026,colombia,Café en grano 1kg,Café,2,$134.400,col$
+V00675,20-11-2026,CO,Taza cerámica,Accesorios,5,$158.000,COP
+V00310,2026-11-21,PA,Taza cerámica,Accesorios,6,48.00,dolares
+V00737,2026-11-24,MX,Taza cerámica,Accesorios,2,MX$291.20,mxn
+V00922,2026-11-23,Panamá,Filtros de papel x100,Accesorios,6,US$ 25.80,USD
+V00108,2026-11-24,México,Filtros de papel x100,Accesorios,3,$234.78,MX$
+V01402,29/11/2026,CR,Prensa francesa,Accesorios,5,"₡ 75,500",colones
+V01058,2026-11-14,mexico,Café molido 500g,Café,3,518.70,mx
+V00861,2026-11-25,PA,Café molido 500g,Café,4,US$ 38.00,US$
+V01184,2026-11-13,Panama,Galletas de avena,Snacks,1,2.90,usd
+V00260,11/02/2026,US,Taza cerámica,Accesorios,5,40.00,USD
+V00090,15/11/2026,CR,Galletas de avena,Snacks,6,"₡8,790",colones
+V00477,14-11-2026,colombia,Chocolate 70%,Snacks,1,$15.000,col$
+V01009,2026-11-15,Panamá,Termo 750ml,Accesorios,6,144.00,dolares
+V01477,21-11-2026,colombia,Prensa francesa,Accesorios,6,708.600,COP
+V01271,2026-11-02,mexico,Filtros de papel x100,Accesorios,4,$313.04,mx
+V00401,2026-11-12,Mexico,Taza cerámica,Accesorios,2,291.20,mxn
+V01301,2026-11-19,PA,Filtros de papel x100,Accesorios,1,$4.30,USD
+V00792,2026-11-07,México,Café en grano 1kg,Café,1,MX$309.40,mx
+V00225,06/11/2026,CR,Taza cerámica,Accesorios,5,"₡20,200",colones
+V01195,2026-11-19,mexico,Taza cerámica,Accesorios,4,$582.40,MXN
+V01110,2026-11-25,Mexico,Prensa francesa,Accesorios,3,1632.54,MX$
+V00726,11/04/2026,USA,Cápsulas x10,Café,5,$31.00,US$
+V01240,06/11/2026,Costa Rica,Galletas de avena,Snacks,6,8790,₡
+V00228,2026-11-12,PA,Galletas de avena,Snacks,4,11.60,usd
+V01222,2026-11-26,Panama,Molinillo manual,Accesorios,2,85.00,USD
+V00193,21/11/2026,CR,Molinillo manual,Accesorios,3,"₡ 64,380",crc
+V00064,10-11-2026,colombia,Termo 750ml,Accesorios,6,568.800,pesos colombianos
+V00226,28-11-2026,Colombia,Prensa francesa,Accesorios,3,$354.300,COP
+V00071,02/11/2026,costa rica,Café en grano 1kg,Café,4,"₡ 34,340",CRC 
+V00397,2026-11-11,México,Termo 750ml,Accesorios,6,2620.80,MXN
+V00919,26-11-2026,Colombia,Cápsulas x10,Café,1,24.500,pesos colombianos
+V00637,30/11/2026,costa rica,Prensa francesa,Accesorios,4,"₡ 60,400",CRC 
+V00705,20/11/2026,Costa Rica,Cápsulas x10,Café,5,15650,crc
+V00139,2026-11-09,Panama,Taza cerámica,Accesorios,6,48.00,US$
+V01267,2026-11-16,MX,Termo 750ml,Accesorios,5,"MX$2,184.00",mxn
+V01174,2026-11-13,mexico,Termo 750ml,Accesorios,3,"MX$1,310.40",MX$
+V00541,2026-11-16,Panama,Café en grano 1kg,Café,6,$102.00,USD
+V00554,2026-11-19,Panamá,Filtros de papel x100,Accesorios,6,US$ 25.80,USD
+V00903,11/26/2026,US,Café molido 500g,Café,3,28.50,US$
+V01455,2026-11-01,MX,Café molido 500g,Café,3,518.70,$
+V00118,03-11-2026,Colombia,Molinillo manual,Accesorios,4,671600,cop
+V00617,27-11-2026,colombia,Termo 750ml,Accesorios,1,94.800,cop
+V01328,26/11/2026,costa rica,Café molido 500g,Café,1,"₡4,800",crc
+V01200,28/11/2026,CR,Molinillo manual,Accesorios,1,"₡ 21,460",colones
+V00179,2026-11-28,mexico,Galletas de avena,Snacks,6,$316.68,mxn
+V00277,29/11/2026,COSTA RICA ,Café en grano 1kg,Café,3,25755,crc
+V00725,11/15/2026,US,Café en grano 1kg,Café,4,68.00,US$
+V00021,2026-11-27,PA,Café molido 500g,Café,1,US$ 9.50,usd
+V01279,2026-11-14,Panamá,Cápsulas x10,Café,5,31.00,US$
+V01318,2026-11-06,Panama,Prensa francesa,Accesorios,1,$29.90,US$
+V00014,17/11/2026,CR,Filtros de papel x100,Accesorios,4,8680,CRC
+V00052,23/11/2026,COSTA RICA ,Taza cerámica,Accesorios,6,24240,CRC 
+V00093,2026-11-08,Panama,Prensa francesa,Accesorios,2,59.80,us
+V00158,28-11-2026,CO,Molinillo manual,Accesorios,6,1.007.400,cop
+V01406,03/11/2026,CR,Café en grano 1kg,Café,1,8585,
+V01362,2026-11-03,Panamá,Molinillo manual,Accesorios,5,US$ 212.50,usd
+V00396,18/11/2026,Costa Rica,Prensa francesa,Accesorios,2,30200,CRC
+V00643,10-11-2026,Colombia,Chocolate 70%,Snacks,5,75.000,col$
+V01170,2026-11-10,México,Galletas de avena,Snacks,4,211.12,MXN
+V00852,03/11/2026,costa rica,Molinillo manual,Accesorios,2,42920,CRC
+V01204,2026-11-22,mexico,Termo 750ml,Accesorios,2,MX$873.60,
+V00933,14/11/2026,CR,Café en grano 1kg,Café,4,"₡ 34,340",CRC 
+V01065,27/11/2026,Costa Rica,Molinillo manual,Accesorios,5,"₡ 107,300",CRC 
+V00942,2026-11-28,Mexico,Café molido 500g,Café,6,"$1,037.40",MXN
+V00700,2026-11-14,Mexico,Molinillo manual,Accesorios,3,"MX$2,320.50",mx
+V01371,17/11/2026,costa rica,Chocolate 70%,Snacks,6,"₡11,520",₡
+V01270,2026-11-29,MX,Taza cerámica,Accesorios,2,$291.20,mx
+V00962,26-11-2026,CO,Prensa francesa,Accesorios,1,118.100,COP
+V01326,,COSTA RICA ,Café en grano 1kg,Café,4,"₡34,340",CRC
+V01470,2026-11-05,mexico,Filtros de papel x100,Accesorios,5,$391.30,MX$
+V00831,2026-11-15,PA,Café en grano 1kg,Café,1,17.00,$
+V00346,2026-11-27,Panamá,Chocolate 70%,Snacks,2,US$ 7.60,usd
+V01187,11/04/2026,US,Galletas de avena,Snacks,3,8.70,US$
+V00656,2026-11-05,México,Café en grano 1kg,Café,5,"$1,547.00",MX$
+V00133,2026-11-15,PA,Molinillo manual,Accesorios,3,127.50,US$
+V00926,2026-11-05,México,Chocolate 70%,Snacks,1,MX$69.16,MX$
+V00509,20/11/2026,COSTA RICA ,Filtros de papel x100,Accesorios,3,6510,CRC 
+V01093,2026-11-14,Panama,Taza cerámica,Accesorios,1,US$ 8.00,usd
+V00116,2026-11-17,PA,Filtros de papel x100,Accesorios,2,8.60,usd
+V00005,21-11-2026,CO,Prensa francesa,Accesorios,2,236.200,
+V01366,10/11/2026,costa rica,Café molido 500g,Café,3,"₡ 14,400",crc
+V01412,02/11/2026,Costa Rica,Café molido 500g,Café,1,"₡ 4,800",CRC 
+V01132,2026-11-12,México,Prensa francesa,Accesorios,4,"$2,176.72",MX$
+V01081,2026-11-19,Mexico,Molinillo manual,Accesorios,5,"$3,867.50",MXN
+V01297,11/07/2026,USA,Prensa francesa,Accesorios,4,$119.60,US$
+V01047,25/11/2026,CR,Filtros de papel x100,Accesorios,5,"₡ 10,850",CRC
+V00444,11/14/2026,US,Molinillo manual,Accesorios,6,255.00,US$
+V01409,04/11/2026,CR,Taza cerámica,Accesorios,4,16160,colones
+V01134,23/11/2026,Costa Rica,Café molido 500g,Café,2,"₡ 9,600",CRC 
+V00222,02-11-2026,Colombia,Termo 750ml,Accesorios,3,284.400,COP
+V00420,20/11/2026,CR,Prensa francesa,Accesorios,2,"₡ 30,200",CRC
+V00452,13-11-2026,CO,Cápsulas x10,Café,1,24500,pesos colombianos
+V00355,11/27/2026,USA,Filtros de papel x100,Accesorios,6,25.80,USD
+V00475,2026-11-18,Mexico,Prensa francesa,Accesorios,6,3265.08,mxn
+V01339,30-11-2026,CO,Prensa francesa,Accesorios,6,708.600,cop
+V00233,23-11-2026,colombia,Molinillo manual,Accesorios,4,671.600,cop
+V01276,2026-11-13,MX,Molinillo manual,Accesorios,1,$773.50,MXN
+V00546,19-11-2026,Colombia,Cápsulas x10,Café,5,$122.500,col$
+V01083,2026-11-23,México,Taza cerámica,Accesorios,4,MX$582.40,mx
+V00875,2026-11-11,Panama,Termo 750ml,Accesorios,5,US$ 120.00,us
+V01298,2026-11-06,Mexico,Prensa francesa,Accesorios,4,"$2,176.72",MXN
+V01265,2026-11-06,MX,Galletas de avena,Snacks,1,MX$52.78,MX$
+V00564,2026-11-27,México,Molinillo manual,Accesorios,5,"$3,867.50",MX$
+V00078,2026-11-22,mexico,Taza cerámica,Accesorios,6,MX$873.60,MX$
+V00830,2026-11-07,PA,Cápsulas x10,Café,5,$31.00,US$
+V00570,2026-11-08,PA,Prensa francesa,Accesorios,3,89.70,USD
+V00232,23/11/2026,CR,Prensa francesa,Accesorios,1,"₡ 15,100",colones
+V01425,2026-11-13,MX,Café en grano 1kg,Café,4,1237.60,MXN
+V00142,2026-11-10,México,Molinillo manual,Accesorios,5,"$3,867.50",MX$
+V01117,2026-11-14,mexico,Filtros de papel x100,Accesorios,6,MX$469.56,mx
+V00574,11/21/2026,USA,Filtros de papel x100,Accesorios,1,US$ 4.30,dolares
+V00640,04/11/2026,CR,Café molido 500g,Café,4,"₡19,200",CRC 
+V01154,14/11/2026,COSTA RICA ,Prensa francesa,Accesorios,5,"₡75,500",CRC 
+V01121,2026-11-04,Panamá,Molinillo manual,Accesorios,5,US$ 212.50,USD
+V00242,09-11-2026,Colombia,Cápsulas x10,Café,1,24500,cop
+V00098,2026-11-18,México,Filtros de papel x100,Accesorios,0,313.04,mxn
+V00543,08/11/2026,costa rica,Molinillo manual,Accesorios,5,107300,crc
+V00632,2026-11-22,México,Prensa francesa,Accesorios,5,"MX$2,720.90",mx
+V00240,27-11-2026,CO,Galletas de avena,Snacks,1,$11.500,cop
+V00294,30/11/2026,COSTA RICA ,Café molido 500g,Café,6,"₡28,800",crc
+V01401,2026-11-22,Mexico,Galletas de avena,Snacks,1,$52.78,mx
+V00597,29-11-2026,colombia,Filtros de papel x100,Accesorios,1,17.000,cop
+V00434,11/22/2026,Estados Unidos,Taza cerámica,Accesorios,5,40.00,US$
+V01135,2026-11-10,Panama,Café en grano 1kg,Café,6,102.00,US$
+V00867,02/11/2026,CR,Café molido 500g,Café,5,24000,₡
+V01244,2026-11-22,México,Chocolate 70%,Snacks,4,MX$276.64,mx
+V00988,2026-11-08,Mexico,Termo 750ml,Accesorios,3,"$1,310.40",mx
+V00553,28/11/2026,CR,Café molido 500g,Café,2,"₡9,600",CRC
+V00560,2026-11-21,mexico,Cápsulas x10,Café,5,MX$564.20,mx
+V01365,2026-11-19,Panamá,Café molido 500g,Café,5,US$ 47.50,USD
+V00561,2026-11-22,mexico,Termo 750ml,Accesorios,6,"$2,620.80",mxn
+V00789,10-11-2026,CO,Café en grano 1kg,Café,1,67200,cop
+V01131,15-11-2026,colombia,Galletas de avena,Snacks,1,11500,
+V01159,2026-11-08,PA,Café molido 500g,Café,5,47.50,usd
+V00035,2026-11-18,mexico,Prensa francesa,Accesorios,1,MX$544.18,mx
+V00325,26/11/2026,costa rica,Molinillo manual,Accesorios,3,64380,CRC
+V01018,27-11-2026,CO,Galletas de avena,Snacks,2,$23.000,pesos colombianos
+V00295,19-11-2026,CO,Galletas de avena,Snacks,5,57500,COP
+V00145,2026-11-18,MX,Cápsulas x10,Café,6,677.04,mxn
+V00853,08/11/2026,COSTA RICA ,Filtros de papel x100,Accesorios,6,"₡ 13,020",CRC 
+V00612,2026-11-14,mexico,Filtros de papel x100,Accesorios,1,78.26,MXN
+V01225,2026-11-25,PA,Filtros de papel x100,Accesorios,4,US$ 17.20,us
+V00648,24-11-2026,colombia,Molinillo manual,Accesorios,5,839500,col$
+V00676,11-11-2026,colombia,Taza cerámica,Accesorios,6,$189.600,col$
+V01066,15/11/2026,COSTA RICA ,Café en grano 1kg,Café,6,"₡51,510",CRC
+V01185,27/11/2026,costa rica,Filtros de papel x100,Accesorios,3,"₡ 6,510",colones
+V01128,2026-11-20,Panama,Galletas de avena,Snacks,3,8.70,us
+V01416,2026-11-04,MX,Cápsulas x10,Café,5,,mx
+V00224,09-11-2026,Colombia,Café en grano 1kg,Café,5,336000,COP
+V01358,09-11-2026,Colombia,Café en grano 1kg,Café,5,336.000,cop
+V00009,2026-11-03,Mexico,Molinillo manual,Accesorios,6,"MX$4,641.00",mx
+V00192,23/11/2026,costa rica,Cápsulas x10,Café,6,18780,CRC
+V01030,02/11/2026,Costa Rica,Galletas de avena,Snacks,3,"₡4,395",₡
+V01044,2026-11-21,mexico,Prensa francesa,Accesorios,6,"MX$3,265.08",mx
+V00031,2026-11-17,PA,Termo 750ml,Accesorios,2,$48.00,USD
+V01424,29-11-2026,CO,Cápsulas x10,Café,1,$24.500,cop
+V01090,30/11/2026,COSTA RICA ,Taza cerámica,Accesorios,3,12120,crc
+V00579,2026-11-25,México,Cápsulas x10,Café,4,MX$451.36,mxn
+V00758,2026-11-07,Mexico,Filtros de papel x100,Accesorios,3,234.78,MXN
+V00718,2026-11-04,mexico,Chocolate 70%,Snacks,1,MX$69.16,mx
+V00413,03-11-2026,colombia,Galletas de avena,Snacks,1,$11.500,COP
+V01413,2026-11-11,mexico,Molinillo manual,Accesorios,2,1547.00,mxn
+V00635,23/11/2026,COSTA RICA ,Prensa francesa,Accesorios,3,"₡ 45,300",crc
+V00211,23/11/2026,Costa Rica,Filtros de papel x100,Accesorios,1,2170,CRC
+V00523,13-11-2026,colombia,Taza cerámica,Accesorios,2,$63.200,pesos colombianos
+V00775,07-11-2026,Colombia,Cápsulas x10,Café,3,73.500,$
+V01368,14/11/2026,Costa Rica,Chocolate 70%,Snacks,1,1920,colones
+V01010,2026-11-05,mexico,Termo 750ml,Accesorios,6,"MX$2,620.80",MXN
+V00262,2026-11-02,Panama,Café molido 500g,Café,2,19.00,$
+V00814,28-11-2026,CO,Chocolate 70%,Snacks,3,45000,pesos colombianos
+V00204,09/11/2026,costa rica,Café en grano 1kg,Café,2,"₡ 17,170",CRC
+V00801,30/11/2026,COSTA RICA ,Termo 750ml,Accesorios,2,"₡24,240",CRC
+V00371,2026-11-23,MX,Termo 750ml,Accesorios,1,$436.80,MXN
+V01292,2026-11-14,México,Café molido 500g,Café,5,$864.50,MX$
+V00719,2026-11-09,MX,Taza cerámica,Accesorios,1,$145.60,mxn
+V01383,08-11-2026,colombia,Filtros de papel x100,Accesorios,4,,pesos colombianos
+V00329,2026-11-19,Panamá,Termo 750ml,Accesorios,2,48.00,USD
+V00189,11/11/2026,Costa Rica,Chocolate 70%,Snacks,5,9600,₡
+V00220,12/11/2026,CR,Cápsulas x10,Café,3,"₡ 9,390",CRC
+V00457,2026-11-26,Panamá,Termo 750ml,Accesorios,4,$96.00,US$
+V00370,11/12/2026,USA,Café molido 500g,Café,2,19.00,us
+V01098,23-11-2026,Colombia,Termo 750ml,Accesorios,6,568800,pesos colombianos
+V01421,2026-11-07,mexico,Chocolate 70%,Snacks,2,MX$138.32,MXN
+V01492,2026-11-07,Mexico,Café molido 500g,Café,5,$864.50,MX$
+V00023,2026-11-21,México,Prensa francesa,Accesorios,4,"MX$2,176.72",MX$
+V00845,2026-11-04,Panamá,Molinillo manual,Accesorios,1,42.50,US$
+V01314,2026-11-02,México,Cápsulas x10,Café,3,$338.52,mxn
+V01373,2026-11-08,MX,Taza cerámica,Accesorios,5,MX$728.00,MX$
+V00252,2026-11-13,Panama,Molinillo manual,Accesorios,4,US$ 170.00,dolares
+V00549,24-11-2026,colombia,Cápsulas x10,Café,1,24500,cop
+V01288,2026-11-05,PA,Chocolate 70%,Snacks,2,$7.60,us
+V00573,12-11-2026,CO,Filtros de papel x100,Accesorios,4,68.000,COP
+V00738,16/11/2026,costa rica,Filtros de papel x100,Accesorios,1,2170,CRC
+V00155,27/11/2026,costa rica,Cápsulas x10,Café,3,"₡9,390",CRC 
+V00156,16/11/2026,CR,Molinillo manual,Accesorios,4,"₡ 85,840",colones
+V00424,16-11-2026,colombia,Termo 750ml,Accesorios,3,284400,$
+V01021,24/11/2026,CR,Prensa francesa,Accesorios,6,"₡ 90,600",CRC
+V00877,10/11/2026,costa rica,Prensa francesa,Accesorios,1,15100,crc
+V00138,2026-11-06,Panamá,Filtros de papel x100,Accesorios,3,$12.90,us
+V01208,2026-11-22,México,Chocolate 70%,Snacks,0,MX$138.32,MXN
+V01330,2026-11-16,PA,Cápsulas x10,Café,2,US$ 12.40,dolares
+V00292,2026-11-07,Panamá,Cápsulas x10,Café,5,$31.00,USD
+V00449,2026-11-03,Panama,Taza cerámica,Accesorios,4,32.00,usd
+V01344,2026-11-18,mexico,Termo 750ml,Accesorios,5,"$2,184.00",MX$
+V01291,08/11/2026,COSTA RICA ,Café en grano 1kg,Café,2,"₡17,170",crc
+V00879,03/11/2026,COSTA RICA ,Galletas de avena,Snacks,5,7325,CRC
+V00999,11/17/2026,US,Molinillo manual,Accesorios,6,US$ 255.00,usd
+V00104,2026-11-18,mexico,Molinillo manual,Accesorios,3,"MX$2,320.50",mx
+V01082,15/11/2026,Costa Rica,Café molido 500g,Café,4,"₡ 19,200",crc
+V01289,2026-11-23,mexico,Taza cerámica,Accesorios,6,MX$873.60,
+V01430,17/11/2026,Costa Rica,Chocolate 70%,Snacks,2,"₡3,840",crc
+V01019,22/11/2026,costa rica,Termo 750ml,Accesorios,2,"₡ 24,240",CRC 
+V00695,2026-11-02,Panama,Galletas de avena,Snacks,4,11.60,USD
+V00400,2026-11-26,mexico,Chocolate 70%,Snacks,2,138.32,MXN
+V01076,2026-11-10,PA,Galletas de avena,Snacks,5,US$ 14.50,dolares
+V01357,,costa rica,Prensa francesa,Accesorios,5,75500,crc
+V00492,15/11/2026,COSTA RICA ,Café en grano 1kg,Café,6,"₡51,510",CRC
+V00668,19/11/2026,COSTA RICA ,Cápsulas x10,Café,1,3130,colones
+V01025,08/11/2026,CR,Galletas de avena,Snacks,4,"₡ 5,860",₡
+V00886,28-11-2026,Colombia,Filtros de papel x100,Accesorios,3,$51.000,cop
+V00077,11/19/2026,US,Chocolate 70%,Snacks,2,7.60,USD
+V00007,2026-11-07,Panama,Galletas de avena,Snacks,3,8.70,usd
+V00586,11/11/2026,COSTA RICA ,Café en grano 1kg,Café,3,25755,crc
+V00966,29/11/2026,COSTA RICA ,Cápsulas x10,Café,6,18780,CRC
+V00803,29-11-2026,colombia,Prensa francesa,Accesorios,5,590500,pesos colombianos
+V01299,2026-11-22,México,Café molido 500g,Café,6,"MX$1,037.40",mx
+V00986,25-11-2026,colombia,Chocolate 70%,Snacks,4,60.000,col$
+V01224,01/11/2026,costa rica,Chocolate 70%,Snacks,4,7680,₡
+V01385,25/11/2026,COSTA RICA ,Filtros de papel x100,Accesorios,2,4340,₡
+V01498,09-11-2026,Colombia,Cápsulas x10,Café,3,73500,
+V00438,2026-11-02,Panama,Molinillo manual,Accesorios,1,US$ 42.50,us
+V01260,2026-11-01,México,Chocolate 70%,Snacks,6,$414.96,MX$
+V00927,2026-11-30,México,Molinillo manual,Accesorios,4,"MX$3,094.00",MX$
+V00383,2026-11-22,México,Molinillo manual,Accesorios,6,"MX$4,641.00",mxn
+V01133,2026-11-15,México,Filtros de papel x100,Accesorios,6,$469.56,MX$
+V00994,2026-11-29,Mexico,Galletas de avena,Snacks,1,MX$52.78,mx
+V00214,2026-11-04,MX,Termo 750ml,Accesorios,5,"MX$2,184.00",mxn
+V00920,30-11-2026,colombia,Taza cerámica,Accesorios,3,$94.800,COP
+V00020,19/11/2026,costa rica,Cápsulas x10,Café,2,"₡ 6,260",CRC
+V00281,02-11-2026,Colombia,Molinillo manual,Accesorios,1,167900,pesos colombianos
+V00682,15/11/2026,COSTA RICA ,Chocolate 70%,Snacks,3,5760,crc
+V01201,2026-11-24,Panama,Cápsulas x10,Café,1,US$ 6.20,usd
+V01203,01-11-2026,colombia,Molinillo manual,Accesorios,1,167.900,col$
+V00419,2026-11-07,Panama,Filtros de papel x100,Accesorios,6,25.80,usd
+V00057,20/11/2026,Costa Rica,Galletas de avena,Snacks,2,"₡ 2,930",crc
+V00414,10/11/2026,CR,Prensa francesa,Accesorios,5,75500,colones
+V00006,17-11-2026,CO,Filtros de papel x100,Accesorios,5,$85.000,
+V01175,03/11/2026,COSTA RICA ,Molinillo manual,Accesorios,2,"₡42,920",CRC
+V00403,2026-11-04,México,Molinillo manual,Accesorios,4,"MX$3,094.00",mxn
+V01219,16/11/2026,costa rica,Termo 750ml,Accesorios,2,"₡ 24,240",CRC
+V01410,2026-11-30,Mexico,Filtros de papel x100,Accesorios,1,MX$78.26,mx
+V01338,20/11/2026,CR,Prensa francesa,Accesorios,3,45300,₡
+V01122,11/06/2026,Estados Unidos,Café en grano 1kg,Café,6,102.00,USD
+V00323,2026-11-04,Panama,Termo 750ml,Accesorios,2,48.00,us
+V01481,2026-11-09,MX,Café en grano 1kg,Café,2,618.80,MXN
+V01080,22/11/2026,COSTA RICA ,Termo 750ml,Accesorios,6,72720,CRC 
+V00314,13/11/2026,CR,Galletas de avena,Snacks,1,"₡ 1,465",₡
+V00149,18/11/2026,COSTA RICA ,Chocolate 70%,Snacks,6,11520,CRC 
+V00918,27-11-2026,colombia,Prensa francesa,Accesorios,6,708.600,pesos colombianos
+V00722,11/15/2026,USA,Café en grano 1kg,Café,6,US$ 102.00,US$
+V00629,2026-11-21,MX,Chocolate 70%,Snacks,2,$138.32,mx
+V01071,2026-11-13,MX,Termo 750ml,Accesorios,4,"MX$1,747.20",$
+V00235,08/11/2026,costa rica,Prensa francesa,Accesorios,3,45300,₡
+V00276,03/11/2026,COSTA RICA ,Molinillo manual,Accesorios,2,"₡42,920",CRC 
+V00427,22-11-2026,Colombia,Molinillo manual,Accesorios,4,$671.600,pesos colombianos
+V01197,07-11-2026,Colombia,Chocolate 70%,Snacks,1,$15.000,pesos colombianos
+V00486,11/07/2026,US,Taza cerámica,Accesorios,2,US$ 16.00,usd
+V01226,2026-11-23,mexico,Taza cerámica,Accesorios,6,873.60,BTC
+V01405,2026-11-14,mexico,Filtros de papel x100,Accesorios,3,MX$234.78,MXN
+V01152,13-11-2026,Colombia,Molinillo manual,Accesorios,1,167.900,COP
+V01458,25/11/2026,COSTA RICA ,Galletas de avena,Snacks,4,"₡ 5,860",CRC 
+V00176,27/11/2026,COSTA RICA ,Café molido 500g,Café,6,28800,CRC
+V00406,02/11/2026,Costa Rica,Prensa francesa,Accesorios,6,"₡90,600",CRC
+V01322,2026-11-03,Panamá,Termo 750ml,Accesorios,2,48.00,usd
+V01311,19/11/2026,CR,Taza cerámica,Accesorios,5,"₡ 20,200",colones
+V00332,26/11/2026,COSTA RICA ,Café en grano 1kg,Café,2,17170,colones
+V00833,2026-11-06,MX,Prensa francesa,Accesorios,1,MX$544.18,mxn
+V00585,2026-11-04,Panama,Café molido 500g,Café,2,US$ 19.00,USD
+V00959,2026-11-28,MX,Café en grano 1kg,Café,4,"$1,237.60",MXN
+V01020,2026-11-14,Panamá,Filtros de papel x100,Accesorios,2,$8.60,US$
+V01126,18/11/2026,CR,Filtros de papel x100,Accesorios,4,"₡8,680",crc
+V00106,25-11-2026,Colombia,Molinillo manual,Accesorios,2,335.800,cop
+V00990,26/11/2026,COSTA RICA ,Taza cerámica,Accesorios,2,8080,colones
+V00544,01/11/2026,Costa Rica,Filtros de papel x100,Accesorios,3,"₡6,510",colones
+V00328,11/14/2026,US,Café molido 500g,Café,2,US$ 19.00,
+V00839,2026-11-19,México,Molinillo manual,Accesorios,3,"MX$2,320.50",mxn
+V00800,2026-11-15,Panama,Chocolate 70%,Snacks,2,$7.60,US$
+V00844,2026-11-27,Panamá,Molinillo manual,Accesorios,4,170.00,US$
+V00219,16/11/2026,costa rica,Termo 750ml,Accesorios,5,"₡ 60,600",BTC
+V01245,17/11/2026,Costa Rica,Molinillo manual,Accesorios,5,"₡ 107,300",CRC
+V01249,2026-11-15,Panama,Café en grano 1kg,Café,3,51.00,dolares
+V01068,2026-11-26,mexico,Cápsulas x10,Café,1,MX$112.84,MX$
+V00893,17/11/2026,costa rica,Galletas de avena,Snacks,5,"₡7,325",crc
+V01378,11/19/2026,USA,Termo 750ml,Accesorios,1,24.00,US$
+V00784,2026-11-24,México,Galletas de avena,Snacks,6,$316.68,mx
+V00688,22/11/2026,Costa Rica,Cápsulas x10,Café,4,12520,₡
+V00097,,Estados Unidos,Taza cerámica,Accesorios,3,24.00,USD
+V00312,09/11/2026,costa rica,Galletas de avena,Snacks,3,4395,₡
+V00443,05-11-2026,Colombia,Cápsulas x10,Café,2,49.000,cop
+V00068,03/11/2026,CR,Filtros de papel x100,Accesorios,6,"₡13,020",colones
+V00184,05/11/2026,costa rica,Galletas de avena,Snacks,6,8790,colones
+V00168,13-11-2026,,Filtros de papel x100,Accesorios,5,$85.000,$
+V00508,2026-11-06,Mexico,Molinillo manual,Accesorios,2,1547.00,mx
+V00987,11/11/2026,US,Cápsulas x10,Café,1,6.20,USD
+V00522,2026-11-20,Mexico,Taza cerámica,Accesorios,1,MX$145.60,MX$
+V01106,2026-11-27,Panama,Chocolate 70%,Snacks,5,US$ 19.00,usd
+V01038,2026-11-18,mexico,Filtros de papel x100,Accesorios,5,391.30,mx
+V01149,24/11/2026,COSTA RICA ,Cápsulas x10,Café,1,3130,₡
+V00187,2026-11-24,,Termo 750ml,Accesorios,6,$144.00,$
+V00689,27/11/2026,costa rica,Filtros de papel x100,Accesorios,2,"₡ 4,340",crc
+V00836,2026-11-07,MX,Café en grano 1kg,Café,1,309.40,MXN
+V01016,04/11/2026,CR,Chocolate 70%,Snacks,3,5760,colones
+V00782,2026-11-02,México,Molinillo manual,Accesorios,3,"MX$2,320.50",MXN
+V00516,2026-11-22,Panamá,Molinillo manual,Accesorios,3,US$ 127.50,dolares
+V00575,19/11/2026,Costa Rica,Cápsulas x10,Café,3,"₡ 9,390",colones
+V00859,22/11/2026,COSTA RICA ,Chocolate 70%,Snacks,4,"₡ 7,680",colones
+V01464,2026-11-23,México,Termo 750ml,Accesorios,6,"$2,620.80",mxn
+V00255,11/25/2026,US,Galletas de avena,Snacks,2,5.80,us
+V00545,2026-11-23,Mexico,Termo 750ml,Accesorios,5,2184.00,mxn
+V00882,06/11/2026,Costa Rica,Café molido 500g,Café,6,"₡28,800",colones
+V00307,2026-11-08,mexico,Molinillo manual,Accesorios,4,3094.00,mx
+V01420,21/11/2026,Costa Rica,Molinillo manual,Accesorios,2,"₡42,920",₡
+V00291,06/11/2026,Costa Rica,Taza cerámica,Accesorios,2,"₡8,080",colones
+V01488,22-11-2026,Colombia,Cápsulas x10,Café,3,73500,pesos colombianos
+V01078,2026-11-02,Panama,Taza cerámica,Accesorios,5,40.00,us
+V00754,2026-11-20,Mexico,Café en grano 1kg,Café,6,"$1,856.40",mxn
+V00337,29/11/2026,COSTA RICA ,Cápsulas x10,Café,3,"₡9,390",crc
+V00719,2026-11-09,MX,Taza cerámica,Accesorios,1,$145.60,mxn
+V01487,2026-11-04,MX,Prensa francesa,Accesorios,6,3265.08,mxn
+V00505,11/11/2026,COSTA RICA ,Chocolate 70%,Snacks,4,7680,CRC 
+V01214,2026-11-03,Mexico,Café en grano 1kg,Café,1,$309.40,MXN
+V01008,18/11/2026,costa rica,Chocolate 70%,Snacks,4,"₡ 7,680",colones
+V01103,2026-11-20,mexico,Molinillo manual,Accesorios,4,3094.00,
+V00258,30/11/2026,costa rica,Galletas de avena,Snacks,1,"₡ 1,465",crc
+V00001,22-11-2026,CO,Cápsulas x10,Café,1,24500,pesos colombianos
+V00917,24-11-2026,CO,Termo 750ml,Accesorios,4,379.200,cop
+V01346,2026-11-08,México,Molinillo manual,Accesorios,1,$773.50,mx
+V01051,2026-11-25,Panama,Prensa francesa,Accesorios,6,$179.40,dolares
+V01108,11/07/2026,USA,Molinillo manual,Accesorios,3,US$ 127.50,usd
+V00200,2026-11-17,Panama,Galletas de avena,Snacks,1,2.90,us
+V00659,01/11/2026,Costa Rica,Galletas de avena,Snacks,3,N/A,₡
+V01123,2026-11-06,Panamá,Taza cerámica,Accesorios,1,8.00,us
+V01387,2026-11-18,PA,Cápsulas x10,Café,4,US$ 24.80,dolares
+V01145,2026-11-15,MX,Café molido 500g,Café,6,1037.40,MX$
+V00716,24/11/2026,costa rica,Galletas de avena,Snacks,2,"₡2,930",₡
+V00010,29/11/2026,Costa Rica,Prensa francesa,Accesorios,2,"₡ 30,200",crc
+V01017,19/11/2026,COSTA RICA ,Prensa francesa,Accesorios,5,75500,colones
+V01230,11/30/2026,USA,Café molido 500g,Café,1,9.50,USD
+V01392,22/11/2026,CR,Prensa francesa,Accesorios,2,30200,₡
+V00613,17-11-2026,Colombia,Café en grano 1kg,Café,4,268.800,cop
+V01381,11/20/2026,US,Café molido 500g,Café,6,$57.00,usd
+V00604,2026-11-25,Panamá,Molinillo manual,Accesorios,4,US$ 170.00,usd
+V00556,30-11-2026,colombia,Café en grano 1kg,Café,4,268800,pesos colombianos
+V01213,11/21/2026,US,Chocolate 70%,Snacks,4,$15.20,us
+V00203,2026-11-19,Panamá,Filtros de papel x100,Accesorios,3,12.90,usd
+V00488,20-11-2026,CO,Café molido 500g,Café,5,$187.500,col$
+V00086,27/11/2026,costa rica,Café molido 500g,Café,1,"₡ 4,800",CRC 
+V01119,11-11-2026,colombia,Galletas de avena,Snacks,6,69000,pesos colombianos
+V00120,13/11/2026,COSTA RICA ,Filtros de papel x100,Accesorios,5,"₡10,850",crc
+V00490,13-11-2026,CO,Taza cerámica,Accesorios,5,$158.000,pesos colombianos
+V00773,16/11/2026,COSTA RICA ,Chocolate 70%,Snacks,1,1920,CRC
+V01193,29/11/2026,CR,Filtros de papel x100,Accesorios,4,"₡8,680",CRC
+V00840,11/17/2026,US,Galletas de avena,Snacks,1,$2.90,dolares
+V01333,2026-11-14,Mexico,Filtros de papel x100,Accesorios,2,$156.52,MX$
+V00053,30/11/2026,CR,Prensa francesa,Accesorios,3,"₡ 45,300",colones
+V00550,11/11/2026,COSTA RICA ,Café en grano 1kg,Café,6,"₡ 51,510",
+V01148,11-11-2026,colombia,Taza cerámica,Accesorios,6,189.600,cop
+V00476,11/20/2026,USA,Taza cerámica,Accesorios,4,US$ 32.00,usd
+V01272,2026-11-30,MX,Taza cerámica,Accesorios,5,728.00,mx
+V00596,2026-11-12,Panama,Prensa francesa,Accesorios,2,$59.80,us
+V00600,11/14/2026,USA,Prensa francesa,Accesorios,5,149.50,usd
+V00250,14/11/2026,CR,Chocolate 70%,Snacks,4,7680,crc
+V00736,29-11-2026,colombia,Café en grano 1kg,Café,6,403.200,pesos colombianos
+V00213,2026-11-23,México,Filtros de papel x100,Accesorios,6,$469.56,MX$
+V00063,29-11-2026,Colombia,Café molido 500g,Café,1,37.500,col$
+V01394,16/11/2026,Costa Rica,Chocolate 70%,Snacks,6,11520,₡
+V01243,2026-11-14,Mexico,Café molido 500g,Café,2,MX$345.80,mx
+V00984,2026-11-26,MX,Café en grano 1kg,Café,5,"$1,547.00",MXN
+V00066,2026-11-23,Panama,Cápsulas x10,Café,1,US$ 6.20,dolares
+V00195,2026-11-21,MX,Café en grano 1kg,Café,6,1856.40,MXN
+V01013,02-11-2026,CO,Chocolate 70%,Snacks,2,$30.000,col$
+V00778,11/26/2026,USA,Molinillo manual,Accesorios,6,$255.00,$
+V01452,23/11/2026,CR,Termo 750ml,Accesorios,4,"₡ 48,480",CRC
+V00273,06-11-2026,Colombia,Filtros de papel x100,Accesorios,4,$68.000,COP
+V00899,02-11-2026,colombia,Café molido 500g,Café,6,225000,pesos colombianos
+V00407,06/11/2026,CR,Chocolate 70%,Snacks,5,"₡9,600",crc
+V01023,2026-11-20,PA,Chocolate 70%,Snacks,5,19.00,US$
+V00468,27-11-2026,colombia,Cápsulas x10,Café,4,98.000,$
+V01191,06-11-2026,Colombia,Chocolate 70%,Snacks,1,15.000,cop
+V00810,2026-11-13,Mexico,Molinillo manual,Accesorios,1,773.50,MX$
+V01300,2026-11-24,Panama,Galletas de avena,Snacks,5,US$ 14.50,usd
+V00667,2026-11-10,Panama,Molinillo manual,Accesorios,2,$85.00,US$
+V00707,03-11-2026,CO,Cápsulas x10,Café,5,$122.500,pesos colombianos
+V00188,13/11/2026,Costa Rica,Taza cerámica,Accesorios,4,16160,₡
+V00263,2026-11-28,MX,Chocolate 70%,Snacks,3,MX$207.48,MX$
+V01210,2026-11-25,Mexico,Prensa francesa,Accesorios,2,"MX$1,088.36",MXN
+V00254,2026-11-08,MX,Café molido 500g,Café,3,518.70,mx
+V00798,11/11/2026,USA,Galletas de avena,Snacks,2,5.80,usd
+V00581,25/11/2026,CR,Filtros de papel x100,Accesorios,3,6510,colones
+V00458,2026-11-05,México,Prensa francesa,Accesorios,4,"$2,176.72",mx
+V00058,21-11-2026,CO,Taza cerámica,Accesorios,1,31600,pesos colombianos
+V01218,13/11/2026,COSTA RICA ,Café molido 500g,Café,5,24000,crc
+V01398,2026-11-26,MX,Filtros de papel x100,Accesorios,3,$234.78,MX$
+V01205,2026-11-12,MX,Filtros de papel x100,Accesorios,4,313.04,mxn
+V01141,23-11-2026,Colombia,Termo 750ml,Accesorios,2,189.600,cop
+V00278,20-11-2026,CO,Filtros de papel x100,Accesorios,2,34.000,cop
+V00069,2026-11-11,Mexico,Taza cerámica,Accesorios,1,145.60,mx
+V00520,2026-11-10,México,Café molido 500g,Café,1,172.90,MXN
+V00880,2026-11-21,Mexico,Prensa francesa,Accesorios,5,"MX$2,720.90",mx
+V00102,30-11-2026,CO,Café molido 500g,Café,2,75.000,pesos colombianos
+V00642,21-11-2026,Colombia,Taza cerámica,Accesorios,6,189.600,col$
+V01482,2026-11-16,MX,Taza cerámica,Accesorios,4,$582.40,mx
+V01453,01/11/2026,CR,Taza cerámica,Accesorios,1,4040,colones
+V00681,07-11-2026,colombia,Cápsulas x10,Café,5,122.500,cop
+V00813,05/11/2026,CR,Galletas de avena,Snacks,5,7325,colones
+V01168,08-11-2026,Colombia,Chocolate 70%,Snacks,1,$15.000,cop
+V00760,2026-11-17,México,Café en grano 1kg,Café,1,MX$309.40,mx
+V01268,30/11/2026,COSTA RICA ,Café molido 500g,Café,6,"₡ 28,800",₡
+V00537,21/11/2026,costa rica,Prensa francesa,Accesorios,2,"₡ 30,200",
+V01390,09-11-2026,CO,Prensa francesa,Accesorios,6,708.600,col$
+V01308,2026-11-19,México,Café molido 500g,Café,6,1037.40,MX$
+V01259,2026-11-12,mexico,Chocolate 70%,Snacks,5,$345.80,mx
+V01136,14-11-2026,Colombia,Chocolate 70%,Snacks,1,15.000,col$
+V00976,2026-11-14,México,Molinillo manual,Accesorios,4,3094.00,MXN
+V00511,24/11/2026,costa rica,Taza cerámica,Accesorios,6,"₡ 24,240",CRC
+V01062,03/11/2026,Costa Rica,Taza cerámica,Accesorios,2,"₡8,080",CRC
+V01034,02/11/2026,COSTA RICA ,Molinillo manual,Accesorios,4,"₡85,840",colones
+V00908,11-11-2026,CO,Galletas de avena,Snacks,1,11500,cop
+V00123,2026-11-09,Panama,Café molido 500g,Café,1,$9.50,usd
+V00747,2026-11-25,PA,Café molido 500g,Café,5,$47.50,us
+V00624,14/11/2026,COSTA RICA ,Prensa francesa,Accesorios,3,"₡45,300",CRC
+V00285,2026-11-06,Mexico,Termo 750ml,Accesorios,1,436.80,mxn
+V00154,2026-11-12,MX,Café molido 500g,Café,4,$691.60,MXN
+V00230,11/11/2026,USA,Café molido 500g,Café,6,US$ 57.00,USD
+V00979,2026-11-12,México,Prensa francesa,Accesorios,3,"MX$1,632.54",MXN
+V00317,2026-11-21,México,Prensa francesa,Accesorios,2,"$1,088.36",MXN
+V00231,07/11/2026,COSTA RICA ,Chocolate 70%,Snacks,2,"₡3,840",crc
+V01234,2026-11-09,PA,Termo 750ml,Accesorios,3,$72.00,
+V00982,2026-11-25,PA,Chocolate 70%,Snacks,3,$11.40,USD
+V01037,03/11/2026,Costa Rica,Chocolate 70%,Snacks,2,"₡3,840",crc
+V01229,2026-11-12,México,Galletas de avena,Snacks,1,52.78,mxn
+V00389,11/25/2026,USA,Chocolate 70%,Snacks,1,$3.80,dolares
+V00496,12-11-2026,Colombia,Filtros de papel x100,Accesorios,3,51.000,cop
+V00991,2026-11-28,Mexico,Chocolate 70%,Snacks,6,414.96,mxn
+V00494,06/11/2026,Costa Rica,Chocolate 70%,Snacks,3,"₡ 5,760",₡
+V00538,04-11-2026,Colombia,Taza cerámica,Accesorios,6,189.600,col$
+V01285,05-11-2026,colombia,Cápsulas x10,Café,3,73500,cop
+V00664,15/11/2026,CR,Café molido 500g,Café,2,"₡ 9,600",CRC
+V00497,2026-11-27,Mexico,Café en grano 1kg,Café,6,"MX$1,856.40",MX$
+V00388,2026-11-22,MX,Prensa francesa,Accesorios,2,1088.36,mxn
+V01465,08/11/2026,COSTA RICA ,Molinillo manual,Accesorios,4,"₡ 85,840",crc
+V00536,2026-11-06,Panama,Café molido 500g,Café,6,US$ 57.00,US$
+V01042,2026-11-10,MX,Café en grano 1kg,Café,4,"MX$1,237.60",mx
+V00514,2026-11-21,México,Filtros de papel x100,Accesorios,3,234.78,$
+V00602,30-11-2026,CO,Cápsulas x10,Café,4,98000,cop
+V00160,08/11/2026,Costa Rica,Filtros de papel x100,Accesorios,6,"₡ 13,020",colones
+V00660,09/11/2026,COSTA RICA ,Chocolate 70%,Snacks,3,5760,crc
+V01035,21/11/2026,costa rica,Taza cerámica,Accesorios,1,"₡ 4,040",CRC
+V00175,2026-11-17,PA,Café en grano 1kg,Café,5,US$ 85.00,
+V01363,2026-11-18,PA,Café en grano 1kg,Café,1,US$ 17.00,usd
+V00489,2026-11-16,mexico,Galletas de avena,Snacks,3,MX$158.34,mx
+V00416,26/11/2026,Costa Rica,Chocolate 70%,Snacks,3,"₡ 5,760",₡
+V01246,2026-11-08,PA,Café molido 500g,Café,2,19.00,usd
+V01171,12/11/2026,Costa Rica,Filtros de papel x100,Accesorios,4,8680,CRC 
+V00521,11/23/2026,USA,Termo 750ml,Accesorios,4,96.00,us
+V00739,2026-11-02,Mexico,Molinillo manual,Accesorios,1,$773.50,MX$
+V00913,15/11/2026,Costa Rica,Taza cerámica,Accesorios,3,"₡ 12,120",colones
+V01129,07/11/2026,COSTA RICA ,Café molido 500g,Café,2,9600,CRC 
+V00013,20/11/2026,costa rica,Café en grano 1kg,Café,1,"₡ 8,585",colones
+V00599,22/11/2026,Costa Rica,Galletas de avena,Snacks,6,"₡ 8,790",crc
+V00854,19-11-2026,Colombia,Prensa francesa,Accesorios,6,708600,pesos colombianos
+V01104,26-11-2026,Colombia,Termo 750ml,Accesorios,3,284.400,pesos colombianos
+V01086,15/11/2026,costa rica,Taza cerámica,Accesorios,6,"₡24,240",crc
+V01443,2026-11-10,México,Galletas de avena,Snacks,2,105.56,MXN
+V00029,2026-11-30,Panamá,Galletas de avena,Snacks,6,17.40,US$
+V00234,21-11-2026,colombia,Filtros de papel x100,Accesorios,1,$17.000,cop
+V00653,11/17/2026,US,Prensa francesa,Accesorios,2,,usd
+V01258,04-11-2026,Colombia,Café molido 500g,Café,2,$75.000,
+V00394,2026-11-25,mexico,Taza cerámica,Accesorios,3,MX$436.80,MXN
+V01043,29-11-2026,colombia,Filtros de papel x100,Accesorios,2,$34.000,col$
+V01087,2026-11-07,México,Prensa francesa,Accesorios,2,"MX$1,088.36",mxn
+V00151,11/21/2026,Estados Unidos,Galletas de avena,Snacks,1,2.90,us
+V00132,24/11/2026,costa rica,Filtros de papel x100,Accesorios,3,"₡6,510",₡
+V00712,30-11-2026,colombia,Termo 750ml,Accesorios,4,379200,COP
+V00825,11/12/2026,USA,Filtros de papel x100,Accesorios,6,US$ 25.80,dolares
+V00762,11-11-2026,CO,Taza cerámica,Accesorios,1,31.600,pesos colombianos
+V01448,2026-11-30,PA,Termo 750ml,Accesorios,0,72.00,USD
+V00302,2026-11-15,mexico,Taza cerámica,Accesorios,4,582.40,MXN
+V01411,09/11/2026,COSTA RICA ,Prensa francesa,Accesorios,3,"₡45,300",colones
+V00907,21-11-2026,CO,Termo 750ml,Accesorios,6,568.800,col$
+V00898,12/11/2026,costa rica,Termo 750ml,Accesorios,6,"₡72,720",CRC 
+V00487,2026-11-25,MX,Café en grano 1kg,Café,1,MX$309.40,MX$
+V00313,15/11/2026,COSTA RICA ,Prensa francesa,Accesorios,2,"₡ 30,200",CRC 
+V00650,,mexico,Chocolate 70%,Snacks,2,$138.32,mx
+V00860,16-11-2026,colombia,Chocolate 70%,Snacks,3,45000,COP
+V01157,2026-11-28,Mexico,Termo 750ml,Accesorios,1,MX$436.80,MX$
+V01150,18/11/2026,Costa Rica,Taza cerámica,Accesorios,5,20200,colones
+V00315,2026-11-18,Panamá,Galletas de avena,Snacks,5,$14.50,US$
+V00299,,costa rica,Termo 750ml,Accesorios,3,36360,₡
+V00909,28/11/2026,COSTA RICA ,Galletas de avena,Snacks,6,8790,colones
+V01137,2026-11-14,Mexico,Termo 750ml,Accesorios,2,$873.60,MX$
+V00578,2026-11-18,MX,Filtros de papel x100,Accesorios,3,234.78,mxn
+V01377,09/11/2026,COSTA RICA ,Termo 750ml,Accesorios,3,"₡36,360",CRC
+V01064,27-11-2026,CO,Prensa francesa,Accesorios,2,$236.200,COP
+V00027,09/11/2026,Costa Rica,Termo 750ml,Accesorios,2,24240,colones
+V00296,26-11-2026,Colombia,Prensa francesa,Accesorios,5,$590.500,pesos colombianos
+V01153,22-11-2026,colombia,Prensa francesa,Accesorios,6,708.600,cop
+V00152,26-11-2026,CO,Filtros de papel x100,Accesorios,1,17.000,cop
+V00144,2026-11-13,Panamá,Prensa francesa,Accesorios,4,119.60,dolares
+V00780,26/11/2026,costa rica,Café en grano 1kg,Café,5,"₡42,925",CRC 
+V00037,2026-11-12,Panamá,Molinillo manual,Accesorios,5,212.50,dolares
+V00609,07/11/2026,COSTA RICA ,Taza cerámica,Accesorios,1,"₡4,040",₡
+V00282,07/11/2026,Costa Rica,Café en grano 1kg,Café,1,8585,CRC
+V01075,02-11-2026,colombia,Cápsulas x10,Café,3,73500,col$
+V00265,2026-11-26,Panamá,Termo 750ml,Accesorios,6,US$ 144.00,usd
+V00717,18/11/2026,CR,Café molido 500g,Café,6,"₡28,800",colones
+V01048,2026-11-18,mexico,Café molido 500g,Café,6,1037.40,MX$
+V00937,2026-11-25,mexico,Galletas de avena,Snacks,2,$105.56,MX$
+V01354,2026-11-14,Panama,Molinillo manual,Accesorios,4,US$ 170.00,USD
+V00456,17-11-2026,CO,Filtros de papel x100,Accesorios,3,$51.000,cop
+V01332,29/11/2026,CR,Filtros de papel x100,Accesorios,2,"₡4,340",crc
+V01350,13/11/2026,COSTA RICA ,Café molido 500g,Café,6,"₡ 28,800",CRC
+V00351,11/27/2026,USA,Cápsulas x10,Café,1,US$ 6.20,US$
+V00938,11/22/2026,US,Café en grano 1kg,Café,3,$51.00,US$
+V01070,11/13/2026,USA,Café en grano 1kg,Café,5,$85.00,US$
+V00956,2026-11-06,PA,Cápsulas x10,Café,4,US$ 24.80,us
+V01325,2026-11-08,Panamá,Termo 750ml,Accesorios,6,144.00,USD
+V00504,19-11-2026,colombia,Galletas de avena,Snacks,0,$69.000,col$
+V00727,23-11-2026,CO,Prensa francesa,Accesorios,1,118100,col$
+V00470,20/11/2026,CR,Chocolate 70%,Snacks,3,"₡5,760",colones
+V01463,2026-11-16,PA,Café en grano 1kg,Café,3,US$ 51.00,us
+V01309,2026-11-22,MX,Chocolate 70%,Snacks,5,MX$345.80,MX$
+V00658,28-11-2026,Colombia,Café en grano 1kg,Café,3,201.600,col$
+V00338,2026-11-30,PA,Filtros de papel x100,Accesorios,1,4.30,
+V01221,16-11-2026,Colombia,Taza cerámica,Accesorios,4,$126.400,COP
+V00271,2026-11-15,PA,Café molido 500g,Café,3,$28.50,us
+V00216,11/12/2026,Estados Unidos,Chocolate 70%,Snacks,5,US$ 19.00,usd
+V00495,2026-11-12,mexico,Cápsulas x10,Café,4,MX$451.36,mx
+V00815,03-11-2026,colombia,Café molido 500g,Café,4,$150.000,cop
+V01217,2026-11-11,PA,Molinillo manual,Accesorios,6,255.00,USD
+V00146,15/11/2026,CR,Prensa francesa,Accesorios,6,90600,colones
+V00348,08/11/2026,CR,Café molido 500g,Café,1,"₡ 4,800",colones
+V00673,11/19/2026,US,Cápsulas x10,Café,5,$31.00,us
+V00423,05/11/2026,costa rica,Taza cerámica,Accesorios,1,"₡4,040",₡
+V00376,30/11/2026,COSTA RICA ,Galletas de avena,Snacks,1,"₡ 1,465",CRC 
+V00174,2026-11-18,Panamá,Prensa francesa,Accesorios,2,59.80,dolares
+V00954,2026-11-04,Panamá,Chocolate 70%,Snacks,4,US$ 15.20,us
+V00115,11/14/2026,Estados Unidos,Café molido 500g,Café,1,US$ 9.50,USD
+V01067,30-11-2026,Colombia,Café molido 500g,Café,4,150000,COP
+V00772,29/11/2026,CR,Galletas de avena,Snacks,2,"₡2,930",CRC
+V00594,2026-11-30,PA,Café molido 500g,Café,1,US$ 9.50,us
+V00846,2026-11-25,Panamá,Molinillo manual,Accesorios,6,$255.00,USD
+V01494,30/11/2026,Costa Rica,Cápsulas x10,Café,4,12520,CRC 
+V00269,04-11-2026,Colombia,Termo 750ml,Accesorios,2,189.600,col$
+V00868,2026-11-26,Mexico,Galletas de avena,Snacks,1,52.78,mx
+V00150,2026-11-20,México,Café en grano 1kg,Café,1,309.40,mxn
+V00107,24/11/2026,costa rica,Cápsulas x10,Café,1,"₡ 3,130",CRC 
+V00128,11/20/2026,USA,Galletas de avena,Snacks,5,US$ 14.50,USD
+V01312,17/11/2026,costa rica,Chocolate 70%,Snacks,3,5760,₡
+V00439,2026-11-19,México,Chocolate 70%,Snacks,5,345.80,
+V00451,2026-11-06,Panama,Molinillo manual,Accesorios,4,170.00,US$
+V00666,29-11-2026,colombia,Galletas de avena,Snacks,6,69000,col$
+V00645,2026-11-27,Panamá,Molinillo manual,Accesorios,6,$255.00,usd
+V01002,15-11-2026,colombia,Prensa francesa,Accesorios,5,$590.500,cop
+V00998,2026-11-24,Mexico,Cápsulas x10,Café,5,MX$564.20,$
+V00410,2026-11-02,MX,Café en grano 1kg,Café,1,309.40,MXN
+V00373,02-11-2026,CO,Cápsulas x10,Café,4,98000,pesos colombianos
+V00041,19-11-2026,colombia,Molinillo manual,Accesorios,5,839500,col$
+V00788,12/11/2026,COSTA RICA ,Café en grano 1kg,Café,2,17170,crc
+V00743,2026-11-06,MX,Café molido 500g,Café,3,$518.70,MXN
+V00843,23-11-2026,Colombia,Galletas de avena,Snacks,2,23.000,cop
+V01493,11/26/2026,USA,Termo 750ml,Accesorios,5,$120.00,US$
+V00408,2026-11-28,México,Filtros de papel x100,Accesorios,1,MX$78.26,MX$
+V00832,2026-11-10,mexico,Molinillo manual,Accesorios,2,"MX$1,547.00",mx
+V00300,2026-11-09,Panama,Termo 750ml,Accesorios,6,144.00,usd
+V00062,14-11-2026,Colombia,Cápsulas x10,Café,1,24.500,col$
+V01151,04/11/2026,CR,Taza cerámica,Accesorios,2,"₡8,080",CRC
+V01486,23-11-2026,colombia,Molinillo manual,Accesorios,5,839500,pesos colombianos
+V00493,2026-11-22,MX,Taza cerámica,Accesorios,4,MX$582.40,mx
+V00450,2026-11-08,México,Filtros de papel x100,Accesorios,5,$391.30,mx
+V00025,11/15/2026,Estados Unidos,Taza cerámica,Accesorios,3,US$ 24.00,us
+V01194,10/11/2026,CR,Café en grano 1kg,Café,4,34340,CRC
+V01329,2026-11-05,Panamá,Termo 750ml,Accesorios,5,US$ 120.00,us
+V00663,11/19/2026,US,Taza cerámica,Accesorios,2,US$ 16.00,dolares
+V00622,06/11/2026,COSTA RICA ,Filtros de papel x100,Accesorios,5,"₡10,850",₡
+V00796,2026-11-05,Panamá,Molinillo manual,Accesorios,3,127.50,dolares
+V00733,11/22/2026,US,Prensa francesa,Accesorios,4,$119.60,us
+V00124,2026-11-30,México,Molinillo manual,Accesorios,1,MX$773.50,MX$
+V01445,07-11-2026,Colombia,Café molido 500g,Café,4,$150.000,pesos colombianos
+V01407,11/16/2026,US,Galletas de avena,Snacks,5,$14.50,us
+V01007,07/11/2026,costa rica,Termo 750ml,Accesorios,1,12120,
+V01364,18/11/2026,CR,Taza cerámica,Accesorios,6,"₡24,240",CRC 
+V00428,,CR,Café en grano 1kg,Café,2,"₡17,170",CRC 
+V00802,24/11/2026,costa rica,Chocolate 70%,Snacks,5,9600,colones
+V01196,2026-11-02,Panama,Prensa francesa,Accesorios,1,$29.90,USD
+V00395,06/11/2026,CR,Cápsulas x10,Café,6,18780,₡
+V01182,2026-11-09,Panama,Galletas de avena,Snacks,4,11.60,dolares
+V01302,19-11-2026,colombia,Taza cerámica,Accesorios,2,63.200,COP
+V00533,27-11-2026,colombia,Café molido 500g,Café,1,$37.500,cop
+V01156,2026-11-21,México,Filtros de papel x100,Accesorios,6,MX$469.56,mx
+V01342,2026-11-06,Mexico,Filtros de papel x100,Accesorios,3,234.78,MX$
+V00694,11/28/2026,Estados Unidos,Taza cerámica,Accesorios,6,US$ 48.00,USD
+V00699,2026-11-25,mexico,Café molido 500g,Café,4,691.60,mx
+V00034,11/25/2026,US,Filtros de papel x100,Accesorios,3,12.90,us
+V01147,2026-11-12,PA,Taza cerámica,Accesorios,2,$16.00,USD
+V00008,04/11/2026,COSTA RICA ,Cápsulas x10,Café,1,"₡ 3,130",colones
+V01274,2026-11-27,mexico,Café molido 500g,Café,4,$691.60,MX$
+V00740,2026-11-04,mexico,Taza cerámica,Accesorios,6,MX$873.60,mxn
+V00474,19/11/2026,CR,Taza cerámica,Accesorios,5,"₡20,200",CRC
+V01012,30-11-2026,Colombia,Café en grano 1kg,Café,5,$336.000,col$
+V01389,16/11/2026,Costa Rica,Taza cerámica,Accesorios,1,"₡ 4,040",colones
+V00931,24/11/2026,COSTA RICA ,Termo 750ml,Accesorios,2,"₡24,240",CRC
+V01375,04/11/2026,Costa Rica,Termo 750ml,Accesorios,0,"₡36,360",CRC
+V00894,2026-11-20,Panamá,Café en grano 1kg,Café,3,51.00,usd
+V00340,2026-11-13,MX,Prensa francesa,Accesorios,5,"$2,720.90",MXN
+V00858,2026-11-20,Mexico,Molinillo manual,Accesorios,2,"$1,547.00",MXN
+V01163,26-11-2026,Colombia,Filtros de papel x100,Accesorios,6,102.000,$
+V01296,08-11-2026,CO,Molinillo manual,Accesorios,1,167.900,col$
+V00114,20/11/2026,COSTA RICA ,Galletas de avena,Snacks,4,"₡ 5,860",CRC 
+V00657,13/11/2026,CR,Chocolate 70%,Snacks,1,"₡1,920",CRC 
+V00513,2026-11-01,PA,Filtros de papel x100,Accesorios,5,21.50,USD
+V00977,22/11/2026,Costa Rica,Termo 750ml,Accesorios,2,"₡ 24,240",
+V00182,05-11-2026,Colombia,Filtros de papel x100,Accesorios,1,17.000,cop
+V01269,08/11/2026,CR,Chocolate 70%,Snacks,6,"₡11,520",CRC 
+V00248,2026-11-06,México,Molinillo manual,Accesorios,2,1547.00,mxn
+V01305,29-11-2026,Colombia,Chocolate 70%,Snacks,3,45000,COP
+V01347,11/18/2026,US,Termo 750ml,Accesorios,2,US$ 48.00,us
+V01046,2026-11-20,MX,Termo 750ml,Accesorios,1,436.80,MX$
+V00251,2026-11-14,México,Taza cerámica,Accesorios,6,MX$873.60,MXN
+V00471,2026-11-15,Mexico,Café molido 500g,Café,2,MX$345.80,mxn
+V00473,2026-11-06,mexico,Café en grano 1kg,Café,3,928.20,MX$
+V01451,03/11/2026,COSTA RICA ,Chocolate 70%,Snacks,3,5760,₡
+V00212,2026-11-17,Panama,Taza cerámica,Accesorios,2,$16.00,us
+V00032,10-11-2026,colombia,Termo 750ml,Accesorios,5,$474.000,COP
+V00916,2026-11-04,México,Taza cerámica,Accesorios,6,873.60,mx
+V01095,29/11/2026,CR,Termo 750ml,Accesorios,2,"₡ 24,240",CRC 
+V01169,24/11/2026,COSTA RICA ,Taza cerámica,Accesorios,2,"₡8,080",₡
+V00136,2026-11-14,México,Filtros de papel x100,Accesorios,1,$78.26,MX$
+V00331,2026-11-15,PA,Prensa francesa,Accesorios,2,59.80,US$
+V01331,2026-11-04,PA,Café molido 500g,Café,1,$9.50,dolares
+V01116,2026-11-10,Panama,Café molido 500g,Café,4,US$ 38.00,usd
+V00730,2026-11-29,PA,Filtros de papel x100,Accesorios,5,21.50,US$
+V00960,06-11-2026,colombia,Termo 750ml,Accesorios,4,379200,pesos colombianos
+V01015,2026-11-02,PA,Prensa francesa,Accesorios,3,89.70,USD
+V00180,2026-11-27,Mexico,Taza cerámica,Accesorios,1,MX$145.60,mxn
+V00246,26-11-2026,Colombia,Cápsulas x10,Café,1,$24.500,
+V00896,2026-11-15,MX,Filtros de papel x100,Accesorios,3,234.78,MXN
+V00741,24-11-2026,CO,Galletas de avena,Snacks,2,23.000,pesos colombianos
+V00378,2026-11-27,México,Galletas de avena,Snacks,4,$211.12,mxn
+V00469,08-11-2026,colombia,Molinillo manual,Accesorios,1,$167.900,pesos colombianos
+V00166,06/11/2026,CR,Prensa francesa,Accesorios,5,75500,CRC
+V00936,11/19/2026,Estados Unidos,Galletas de avena,Snacks,2,$5.80,dolares
+V01304,24-11-2026,CO,Cápsulas x10,Café,1,24500,col$
+V00198,08/11/2026,CR,Filtros de papel x100,Accesorios,1,2170,₡
+V00885,11/28/2026,USA,Filtros de papel x100,Accesorios,4,$17.20,$
+V01097,2026-11-16,PA,Chocolate 70%,Snacks,4,US$ 15.20,$
+V00566,2026-11-13,PA,Café molido 500g,Café,6,$57.00,dolares
+V00399,03-11-2026,CO,Molinillo manual,Accesorios,5,839500,COP
+V01499,2026-11-03,México,Prensa francesa,Accesorios,2,"$1,088.36",mx
+V00809,30-11-2026,CO,Molinillo manual,Accesorios,4,$671.600,col$
+V00905,23/11/2026,CR,Prensa francesa,Accesorios,5,"₡ 75,500",CRC 
+V01370,11/29/2026,US,Café en grano 1kg,Café,6,102.00,usd
+V00761,2026-11-14,Panama,Taza cerámica,Accesorios,6,48.00,USD
+V01459,2026-11-08,Panama,Galletas de avena,Snacks,4,US$ 11.60,us
+V00380,2026-11-20,Panamá,Taza cerámica,Accesorios,3,US$ 24.00,US$
+V01111,27-11-2026,CO,Galletas de avena,Snacks,6,69000,cop
+V01139,28-11-2026,CO,Taza cerámica,Accesorios,4,126.400,cop
+V01449,2026-11-29,MX,Chocolate 70%,Snacks,5,$345.80,MXN
+V01343,2026-11-20,Panama,Molinillo manual,Accesorios,2,85.00,US$
+V00641,11/14/2026,USA,Filtros de papel x100,Accesorios,1,4.30,USD
+V00583,2026-11-06,Panamá,Molinillo manual,Accesorios,5,212.50,USD
+V01100,28-11-2026,CO,Taza cerámica,Accesorios,4,$126.400,
+V00256,11/18/2026,Estados Unidos,Café molido 500g,Café,2,19.00,us
+V00625,2026-11-29,MX,Cápsulas x10,Café,2,225.68,MXN
+V00333,2026-11-16,PA,Filtros de papel x100,Accesorios,1,US$ 4.30,$
+V01253,09-11-2026,CO,Café en grano 1kg,Café,5,$336.000,COP
+V01146,02-11-2026,CO,Galletas de avena,Snacks,1,11.500,cop
+V00838,19/11/2026,costa rica,Taza cerámica,Accesorios,2,"₡8,080",
+V01345,2026-11-03,Panamá,Galletas de avena,Snacks,6,,USD
+V00284,03/11/2026,Costa Rica,Chocolate 70%,Snacks,4,7680,₡
+V00460,19/11/2026,CR,Chocolate 70%,Snacks,1,"₡1,920",₡
+V00060,2026-11-21,Mexico,Taza cerámica,Accesorios,3,$436.80,MXN
+V00387,22/11/2026,costa rica,Café molido 500g,Café,2,"₡9,600",₡
+V00841,2026-11-07,México,Taza cerámica,Accesorios,3,MX$436.80,MXN
+V01447,19/11/2026,CR,Café molido 500g,Café,3,"₡ 14,400",CRC
+V01056,28/11/2026,costa rica,Taza cerámica,Accesorios,5,"₡ 20,200",CRC
+V01232,08-11-2026,CO,Café molido 500g,Café,1,$37.500,cop
+V00202,11/22/2026,US,Termo 750ml,Accesorios,2,48.00,USD
+V01348,11/28/2026,USA,Cápsulas x10,Café,3,18.60,usd
+V01045,2026-11-11,Panama,Taza cerámica,Accesorios,4,32.00,USD
+V00685,12/11/2026,CR,Chocolate 70%,Snacks,1,1920,CRC
+V00007,2026-11-07,Panama,Galletas de avena,Snacks,3,8.70,usd
+V00591,2026-11-22,PA,Molinillo manual,Accesorios,1,42.50,usd
+V00820,06-11-2026,colombia,Termo 750ml,Accesorios,6,568.800,
+V00364,2026-11-25,México,Termo 750ml,Accesorios,3,1310.40,MXN
+V00322,11/17/2026,Estados Unidos,Prensa francesa,Accesorios,2,59.80,us
+V01467,2026-11-28,PA,Galletas de avena,Snacks,6,$17.40,USD
+V00587,2026-11-24,México,Chocolate 70%,Snacks,2,138.32,MX$
+V00951,21-11-2026,Colombia,Chocolate 70%,Snacks,1,15.000,pesos colombianos
+V01014,10/11/2026,Costa Rica,Termo 750ml,Accesorios,1,"₡ 12,120",colones
+V00828,2026-11-09,Mexico,Molinillo manual,Accesorios,1,$773.50,mxn
+V00462,09/11/2026,costa rica,Chocolate 70%,Snacks,4,"₡ 7,680",colones
+V00804,11/11/2026,USA,Café en grano 1kg,Café,6,102.00,dolares
+V01242,2026-11-09,MX,Café molido 500g,Café,1,,mxn
+V00839,2026-11-19,México,Molinillo manual,Accesorios,3,"MX$2,320.50",mxn
+V00217,24-11-2026,CO,Prensa francesa,Accesorios,6,708.600,col$
+V00744,27-11-2026,Colombia,Café en grano 1kg,Café,1,67200,cop
+V01107,04-11-2026,Colombia,Café en grano 1kg,Café,1,67.200,col$
+V01490,09/11/2026,Costa Rica,Chocolate 70%,Snacks,4,"₡ 7,680",₡
+V00857,04-11-2026,Colombia,Café molido 500g,Café,1,37.500,pesos colombianos
+V00092,17-11-2026,colombia,Prensa francesa,Accesorios,2,,col$
+V01079,07-11-2026,CO,Taza cerámica,Accesorios,6,$189.600,cop
+V00837,03-11-2026,CO,Prensa francesa,Accesorios,6,708.600,cop
+V01386,20/11/2026,COSTA RICA ,Termo 750ml,Accesorios,2,24240,CRC
+V01415,24/11/2026,costa rica,Cápsulas x10,Café,4,12520,crc
+V00366,15-11-2026,Colombia,Termo 750ml,Accesorios,5,$474.000,pesos colombianos
+V00593,18/11/2026,Costa Rica,Café en grano 1kg,Café,2,17170,CRC 
+V00227,2026-11-12,Mexico,Taza cerámica,Accesorios,3,$436.80,MX$
+V01287,11/10/2026,US,Prensa francesa,Accesorios,4,119.60,dolares
+V00448,2026-11-20,MX,Galletas de avena,Snacks,6,MX$316.68,mx
+V01355,2026-11-05,PA,Café molido 500g,Café,6,57.00,dolares
+V01124,22-11-2026,Colombia,Chocolate 70%,Snacks,1,15000,COP
+V00253,17/11/2026,costa rica,Molinillo manual,Accesorios,4,85840,CRC 
+V00776,16/11/2026,COSTA RICA ,Prensa francesa,Accesorios,2,"₡ 30,200",CRC 
+V00270,11/11/2026,CR,Cápsulas x10,Café,6,"₡ 18,780",₡
+V00769,19/11/2026,,Chocolate 70%,Snacks,2,"₡ 3,840",$
+V00481,2026-11-04,mexico,Prensa francesa,Accesorios,1,$544.18,mxn
+V01006,2026-11-27,MX,Filtros de papel x100,Accesorios,1,$78.26,MX$
+V00582,2026-11-12,Panamá,Molinillo manual,Accesorios,2,$85.00,us
+V00048,23/11/2026,Costa Rica,Cápsulas x10,Café,5,"₡ 15,650",colones
+V00851,2026-11-05,Panama,Filtros de papel x100,Accesorios,4,$17.20,usd
+V00884,2026-11-17,Panamá,Taza cerámica,Accesorios,3,24.00,us
+V00721,13/11/2026,CR,Galletas de avena,Snacks,2,2930,₡
+V00342,04/11/2026,COSTA RICA ,Chocolate 70%,Snacks,3,"₡5,760",CRC
+V00320,11/24/2026,Estados Unidos,Café molido 500g,Café,5,47.50,us
+V00061,11/21/2026,Estados Unidos,Galletas de avena,Snacks,2,$5.80,usd
+V01456,11/09/2026,Estados Unidos,Molinillo manual,Accesorios,6,255.00,us
+V00925,09-11-2026,Colombia,Chocolate 70%,Snacks,5,$75.000,col$
+V00646,2026-11-16,mexico,Cápsulas x10,Café,6,MX$677.04,mx
+V00598,11/11/2026,Costa Rica,Filtros de papel x100,Accesorios,6,13020,CRC 
+V00623,19/11/2026,Costa Rica,Cápsulas x10,Café,2,"₡ 6,260",CRC
+V01212,2026-11-28,MX,Taza cerámica,Accesorios,5,728.00,MX$
+V01085,2026-11-01,MX,Café en grano 1kg,Café,3,N/A,mx
+V00426,11/11/2026,COSTA RICA ,Taza cerámica,Accesorios,2,8080,crc
+V00171,11/16/2026,USA,Cápsulas x10,Café,2,12.40,US$
+V01396,2026-11-24,México,Galletas de avena,Snacks,5,MX$263.90,mx
+V00997,2026-11-25,MX,Taza cerámica,Accesorios,3,436.80,MX$
+V00161,13/11/2026,Costa Rica,Café molido 500g,Café,6,28800,colones
+V00067,22/11/2026,COSTA RICA ,Taza cerámica,Accesorios,2,"₡ 8,080",₡
+V00826,2026-11-21,México,Café en grano 1kg,Café,5,"$1,547.00",MXN
+V00524,2026-11-08,Panamá,Prensa francesa,Accesorios,1,US$ 29.90,us
+V00799,2026-11-18,Mexico,Café molido 500g,Café,6,,mx
+V00349,05-11-2026,CO,Café en grano 1kg,Café,5,336.000,col$
+V01091,11/17/2026,Estados Unidos,Galletas de avena,Snacks,4,11.60,usd
+V01442,2026-11-07,Panamá,Termo 750ml,Accesorios,5,$120.00,US$
+V01022,19/11/2026,CR,Prensa francesa,Accesorios,5,"₡75,500",crc
+V00947,11/17/2026,USA,Taza cerámica,Accesorios,4,32.00,us
+V00311,2026-11-01,PA,Café molido 500g,Café,4,$38.00,usd
+V00911,2026-11-07,Mexico,Café en grano 1kg,Café,4,1237.60,mxn
+V01264,2026-11-14,Panama,Molinillo manual,Accesorios,1,42.50,USD
+V00655,2026-11-07,Panama,Molinillo manual,Accesorios,4,US$ 170.00,us
+V00698,11/22/2026,USA,Chocolate 70%,Snacks,5,US$ 19.00,dolares
+V00703,2026-11-16,Panama,Café en grano 1kg,Café,2,US$ 34.00,us
+V01261,19/11/2026,costa rica,Prensa francesa,Accesorios,1,"₡15,100",CRC 
+V00975,2026-11-30,mexico,Molinillo manual,Accesorios,5,3867.50,MX$
+V00797,2026-11-10,México,Cápsulas x10,Café,2,$225.68,MXN
+V01109,23-11-2026,colombia,Galletas de avena,Snacks,2,$23.000,COP
+V00674,2026-11-18,mexico,Café en grano 1kg,Café,3,928.20,mxn
+V00862,2026-11-15,MX,Termo 750ml,Accesorios,1,MX$436.80,mx
+V01353,11/05/2026,Estados Unidos,Cápsulas x10,Café,4,US$ 24.80,US$
+V00590,02/11/2026,CR,Termo 750ml,Accesorios,6,"₡ 72,720",₡
+V00131,2026-11-23,Mexico,Café en grano 1kg,Café,1,MX$309.40,mxn
+V00453,2026-11-27,MX,Cápsulas x10,Café,5,MX$564.20,$
+V01198,2026-11-16,Panamá,Molinillo manual,Accesorios,5,US$ 212.50,us
+V00038,17-11-2026,CO,Filtros de papel x100,Accesorios,5,85.000,col$
+V00461,14/11/2026,Costa Rica,Molinillo manual,Accesorios,1,"₡ 21,460",₡
+V00454,29/11/2026,CR,Chocolate 70%,Snacks,5,"₡ 9,600",crc
+V00199,11/05/2026,Estados Unidos,Filtros de papel x100,Accesorios,2,8.60,USD
+V01319,21/11/2026,Costa Rica,Prensa francesa,Accesorios,6,"₡90,600",₡
+V00948,19/11/2026,CR,Galletas de avena,Snacks,4,5860,CRC 
+V00547,11/28/2026,US,Galletas de avena,Snacks,5,14.50,US$
+V01143,2026-11-24,MX,Filtros de papel x100,Accesorios,2,$156.52,mx
+V00266,22-11-2026,Colombia,Galletas de avena,Snacks,2,23000,col$
+V00849,28-11-2026,colombia,Café en grano 1kg,Café,4,268.800,pesos colombianos
+V00039,2026-11-26,Panamá,Termo 750ml,Accesorios,5,120.00,us
+V01450,,costa rica,Café en grano 1kg,Café,4,34340,colones
+V00834,2026-11-23,México,Taza cerámica,Accesorios,3,$436.80,MX$
+V01335,10-11-2026,colombia,Molinillo manual,Accesorios,1,$167.900,COP
+V01483,27/11/2026,Costa Rica,Taza cerámica,Accesorios,5,"₡20,200",CRC
+V01278,05-11-2026,Colombia,Prensa francesa,Accesorios,2,$236.200,col$
+V00372,11-11-2026,Colombia,Molinillo manual,Accesorios,6,$1.007.400,COP
+V00817,2026-11-18,Panamá,Termo 750ml,Accesorios,1,US$ 24.00,US$
+V00094,2026-11-09,México,Café molido 500g,Café,5,864.50,MX$
+V01028,2026-11-09,PA,Café en grano 1kg,Café,1,US$ 17.00,usd
+V00567,05/11/2026,costa rica,Prensa francesa,Accesorios,1,"₡15,100",₡
+V00355,11/27/2026,USA,Filtros de papel x100,Accesorios,6,25.80,USD
+V01181,2026-11-08,Panamá,Termo 750ml,Accesorios,1,$24.00,usd
+V01341,2026-11-04,Mexico,Galletas de avena,Snacks,4,211.12,mxn
+V00441,13-11-2026,Colombia,Molinillo manual,Accesorios,3,503700,COP
+V00969,28-11-2026,colombia,Termo 750ml,Accesorios,6,568800,col$
+V01336,29/11/2026,Costa Rica,Café molido 500g,Café,5,"₡ 24,000",₡
+V00101,26/11/2026,Costa Rica,Galletas de avena,Snacks,6,8790,
+V01178,2026-11-14,mexico,Café molido 500g,Café,1,$172.90,mxn
+V01105,2026-11-08,PA,Prensa francesa,Accesorios,6,$179.40,us
+V01053,2026-11-02,México,Prensa francesa,Accesorios,4,"MX$2,176.72",MX$
+V01248,2026-11-14,Panamá,Café en grano 1kg,Café,5,"$85,000.00",US$
+V01273,09/11/2026,COSTA RICA ,Taza cerámica,Accesorios,1,4040,CRC 
+V00393,2026-11-20,Mexico,Termo 750ml,Accesorios,2,MX$873.60,mxn
+V01149,24/11/2026,COSTA RICA ,Cápsulas x10,Café,1,3130,₡
+V00888,2026-11-15,mexico,Termo 750ml,Accesorios,5,"$2,184.00",mxn
+V00163,26/11/2026,costa rica,Chocolate 70%,Snacks,2,3840,CRC
+V00527,11/23/2026,US,Galletas de avena,Snacks,4,11.60,USD
+V00377,05-11-2026,colombia,Termo 750ml,Accesorios,1,94800,pesos colombianos
+V00046,19/11/2026,CR,Café en grano 1kg,Café,2,17170,crc
+V01376,2026-11-09,Mexico,Galletas de avena,Snacks,3,$158.34,MX$
+V01250,07-11-2026,colombia,Café en grano 1kg,Café,6,403200,cop
+V01286,02-11-2026,colombia,Molinillo manual,Accesorios,4,$671.600,pesos colombianos
+V01227,2026-11-28,Panama,Prensa francesa,Accesorios,4,119.60,$
+V00162,01-11-2026,Colombia,Taza cerámica,Accesorios,2,63.200,$
+V01050,15/11/2026,COSTA RICA ,Molinillo manual,Accesorios,2,"₡ 42,920",CRC
+V00783,18-11-2026,Colombia,Taza cerámica,Accesorios,2,63.200,pesos colombianos
+V01399,21/11/2026,CR,Galletas de avena,Snacks,1,"₡1,465",colones
+V00301,11/10/2026,USA,Termo 750ml,Accesorios,3,$72.00,usd
+V00079,26/11/2026,Costa Rica,Café molido 500g,Café,4,19200,CRC 
+V01241,04/11/2026,Costa Rica,Café molido 500g,Café,2,"₡9,600",CRC 
+V00669,2026-11-16,México,Taza cerámica,Accesorios,2,MX$291.20,mx
+V00157,2026-11-11,MX,Café en grano 1kg,Café,3,$928.20,MXN
+V00084,2026-11-12,Panamá,Filtros de papel x100,Accesorios,4,17.20,us
+V01179,25-11-2026,colombia,Filtros de papel x100,Accesorios,3,51000,pesos colombianos
+V01166,21/11/2026,COSTA RICA ,Café molido 500g,Café,1,"₡4,800",CRC
+V01073,19-11-2026,CO,Taza cerámica,Accesorios,5,$158.000,col$
+V00500,26/11/2026,costa rica,Termo 750ml,Accesorios,3,"₡ 36,360",BTC
+V00939,2026-11-12,Panamá,Galletas de avena,Snacks,1,$2.90,US$
+V00708,08-11-2026,colombia,Termo 750ml,Accesorios,6,568800,col$
+V00563,2026-11-30,Mexico,Molinillo manual,Accesorios,3,2320.50,MX$
+V00883,09/11/2026,COSTA RICA ,Chocolate 70%,Snacks,5,"₡ 9,600",CRC
+V01011,23-11-2026,Colombia,Taza cerámica,Accesorios,4,126.400,col$
+V00297,2026-11-21,mexico,Termo 750ml,Accesorios,5,2184.00,MX$
+V00259,19/11/2026,costa rica,Taza cerámica,Accesorios,4,"₡16,160",CRC
+V00194,11/02/2026,USA,Filtros de papel x100,Accesorios,6,25.80,US$
+V01238,2026-11-06,MX,Filtros de papel x100,Accesorios,6,MX$469.56,MX$
+V00173,2026-11-03,México,Galletas de avena,Snacks,1,52.78,mxn
+V00359,29/11/2026,CR,Filtros de papel x100,Accesorios,4,"₡ 8,680",₡
+V00510,2026-11-17,México,Termo 750ml,Accesorios,4,"$1,747.20",mxn
+V00812,2026-11-26,México,Termo 750ml,Accesorios,0,1310.40,MX$
+V01233,21-11-2026,colombia,Filtros de papel x100,Accesorios,6,$102.000,pesos colombianos
+V00075,25-11-2026,colombia,Taza cerámica,Accesorios,6,189.600,pesos colombianos
+V00732,23-11-2026,colombia,Termo 750ml,Accesorios,1,$94.800,col$
+V01236,09/11/2026,Costa Rica,Café en grano 1kg,Café,5,"₡ 42,925",colones
+V00073,2026-11-20,PA,Taza cerámica,Accesorios,2,16.00,dolares
+V00610,14/11/2026,Costa Rica,Taza cerámica,Accesorios,6,"₡24,240",crc
+V00665,2026-11-04,PA,Filtros de papel x100,Accesorios,1,4.30,dolares
+V00915,04-11-2026,colombia,Café molido 500g,Café,6,$225.000,pesos colombianos
+V00036,27-11-2026,colombia,Galletas de avena,Snacks,6,69.000,pesos colombianos
+V00855,11/16/2026,US,Chocolate 70%,Snacks,3,$11.40,USD
+V00731,2026-11-14,MX,Filtros de papel x100,Accesorios,6,$469.56,MX$
+V00601,21/11/2026,Costa Rica,Cápsulas x10,Café,5,15650,CRC 
+V01235,16-11-2026,CO,Chocolate 70%,Snacks,2,30000,pesos colombianos
+V00548,2026-11-10,Mexico,Prensa francesa,Accesorios,5,"MX$2,720.90",MX$
+V01112,28/11/2026,Costa Rica,Filtros de papel x100,Accesorios,2,"₡4,340",colones
+V00049,17-11-2026,CO,Filtros de papel x100,Accesorios,3,51000,col$
+V00607,2026-11-12,mexico,Café en grano 1kg,Café,6,"MX$1,856.40",MX$
+V01388,02-11-2026,CO,Galletas de avena,Snacks,4,$46.000,pesos colombianos
+V01280,06-11-2026,colombia,Cápsulas x10,Café,3,$73.500,cop
+V00517,15/11/2026,Costa Rica,Cápsulas x10,Café,6,18780,CRC 
+V00757,2026-11-16,MX,Cápsulas x10,Café,2,225.68,$
+V00103,30-11-2026,colombia,Taza cerámica,Accesorios,6,$189.600,cop
+V00752,11/07/2026,USA,Cápsulas x10,Café,6,37.20,usd
+V00172,22-11-2026,colombia,Termo 750ml,Accesorios,4,$379.200,cop
+V01003,2026-11-26,México,Galletas de avena,Snacks,5,263.90,mxn
+V00249,02-11-2026,colombia,Galletas de avena,Snacks,5,$57.500,pesos colombianos
+V00082,12/11/2026,CR,Café en grano 1kg,Café,5,"₡42,925",colones
+V00577,2026-11-26,México,Filtros de papel x100,Accesorios,2,156.52,$
+V00952,11/10/2026,Estados Unidos,Cápsulas x10,Café,2,12.40,dolares
+V00100,2026-11-09,Panama,Filtros de papel x100,Accesorios,6,$25.80,usd
+V01500,2026-11-08,Panamá,Café molido 500g,Café,4,38.00,US$
+V01254,2026-11-11,Panamá,Café en grano 1kg,Café,3,51.00,usd
+V01055,11/03/2026,Estados Unidos,Galletas de avena,Snacks,2,US$ 5.80,dolares
+V00405,2026-11-30,Panama,Chocolate 70%,Snacks,3,11.40,US$
+V01441,05/11/2026,CR,Molinillo manual,Accesorios,1,"₡21,460",₡
+V01209,04/11/2026,CR,Filtros de papel x100,Accesorios,6,13020,colones
+V00691,22-11-2026,CO,Filtros de papel x100,Accesorios,2,$34.000,pesos colombianos
+V00015,15-11-2026,colombia,Termo 750ml,Accesorios,6,568800,cop
+V00308,2026-11-12,Panama,Cápsulas x10,Café,3,$18.60,us
+V00164,11/09/2026,Estados Unidos,Termo 750ml,Accesorios,5,120.00,dolares
+V00786,2026-11-12,Panama,Termo 750ml,Accesorios,4,$96.00,US$
+V01089,2026-11-30,México,Café en grano 1kg,Café,1,$309.40,mx
+V00869,12/11/2026,CR,Filtros de papel x100,Accesorios,3,"₡6,510",crc
+V00367,11/11/2026,CR,Café en grano 1kg,Café,4,34340,CRC
+V00229,01/11/2026,Costa Rica,Filtros de papel x100,Accesorios,1,"₡ 2,170",CRC
+V00748,05-11-2026,colombia,Filtros de papel x100,Accesorios,2,34.000,pesos colombianos
+V01096,03-11-2026,Colombia,Cápsulas x10,Café,5,122500,col$
+V00687,21-11-2026,Colombia,Molinillo manual,Accesorios,6,$1.007.400,cop
+V01393,25/11/2026,Costa Rica,Prensa francesa,Accesorios,2,30200,colones
+V00764,05/11/2026,COSTA RICA ,Taza cerámica,Accesorios,5,20200,crc
+V01029,06/11/2026,Costa Rica,Prensa francesa,Accesorios,1,15100,crc
+V00923,04-11-2026,CO,Chocolate 70%,Snacks,1,15.000,pesos colombianos
+V01237,10/11/2026,CR,Galletas de avena,Snacks,2,"₡ 2,930",CRC 
+V00238,11/11/2026,costa rica,Filtros de papel x100,Accesorios,1,"₡2,170",colones
+V00530,11/11/2026,COSTA RICA ,Filtros de papel x100,Accesorios,3,,CRC
+V00871,04-11-2026,CO,Molinillo manual,Accesorios,2,335.800,pesos colombianos
+V00621,03/11/2026,COSTA RICA ,Chocolate 70%,Snacks,6,"₡ 11,520",CRC 
+V00112,25/11/2026,Costa Rica,Café molido 500g,Café,4,"₡19,200",CRC
+V00866,2026-11-13,Panamá,Galletas de avena,Snacks,6,US$ 17.40,us
+V00823,17-11-2026,Colombia,Galletas de avena,Snacks,1,11.500,cop
+V00996,15/11/2026,COSTA RICA ,Taza cerámica,Accesorios,5,"₡ 20,200",colones
+V00024,10/11/2026,CR,Termo 750ml,Accesorios,1,12120,colones
+V00932,08-11-2026,Colombia,Cápsulas x10,Café,1,24500,pesos colombianos
+V01282,29/11/2026,Costa Rica,Café molido 500g,Café,2,"₡ 9,600",₡
+V01382,2026-11-28,Panamá,Café en grano 1kg,Café,3,51.00,USD
+V01177,13/11/2026,COSTA RICA ,Molinillo manual,Accesorios,4,"₡ 85,840",CRC
+V01320,2026-11-09,Panama,Taza cerámica,Accesorios,5,"$40,000.00",usd
+V00654,2026-11-30,MX,Café en grano 1kg,Café,4,"MX$1,237.60",mxn
+V00330,2026-11-16,PA,Molinillo manual,Accesorios,0,$255.00,USD
+V00026,2026-11-13,MX,Cápsulas x10,Café,3,338.52,MXN
+V00829,17-11-2026,Colombia,Prensa francesa,Accesorios,3,354.300,COP
+V00208,28/11/2026,costa rica,Galletas de avena,Snacks,4,"₡5,860",colones
+V00710,10/11/2026,Costa Rica,Termo 750ml,Accesorios,6,"₡ 72,720",colones
+V00170,05/11/2026,COSTA RICA ,Cápsulas x10,Café,3,9390,CRC
+V00953,11/14/2026,US,Prensa francesa,Accesorios,5,$149.50,dolares
+V00218,26-11-2026,colombia,Filtros de papel x100,Accesorios,3,51000,COP
+V01060,2026-11-02,mexico,Prensa francesa,Accesorios,4,2176.72,mxn
+V01294,11-11-2026,CO,Filtros de papel x100,Accesorios,4,68000,COP
+V00335,2026-11-08,PA,Molinillo manual,Accesorios,3,US$ 127.50,usd
+V00368,18-11-2026,CO,Chocolate 70%,Snacks,1,15000,col$
+V01414,20-11-2026,colombia,Filtros de papel x100,Accesorios,1,17000,pesos colombianos
+V01438,15/11/2026,costa rica,Cápsulas x10,Café,1,3130,CRC 
+V00072,11/30/2026,US,Prensa francesa,Accesorios,6,US$ 179.40,us
+V00985,28-11-2026,CO,Taza cerámica,Accesorios,3,94800,pesos colombianos
+V00793,2026-11-14,Panama,Galletas de avena,Snacks,3,US$ 8.70,US$
+V00638,12/11/2026,COSTA RICA ,Cápsulas x10,Café,5,"₡ 15,650",colones
+V00584,30/11/2026,costa rica,Taza cerámica,Accesorios,2,"₡ 8,080",CRC
+V00309,2026-11-01,PA,Filtros de papel x100,Accesorios,1,4.30,
+V00872,2026-11-22,Panama,Filtros de papel x100,Accesorios,5,US$ 21.50,USD
+V00369,29/11/2026,Costa Rica,Chocolate 70%,Snacks,5,9600,₡
+V00787,11/23/2026,Estados Unidos,Chocolate 70%,Snacks,6,22.80,dolares
+V00696,05-11-2026,Colombia,Chocolate 70%,Snacks,3,45000,COP
+V00191,2026-11-04,mexico,Cápsulas x10,Café,4,451.36,mxn
+V00892,2026-11-22,México,Café en grano 1kg,Café,4,"MX$1,237.60",MXN
+V00619,29-11-2026,Colombia,Termo 750ml,Accesorios,1,94800,cop
+V00433,05/11/2026,CR,Termo 750ml,Accesorios,5,"₡ 60,600",CRC
+V00091,15/11/2026,Costa Rica,Taza cerámica,Accesorios,5,"₡20,200",crc
+V00385,2026-11-19,mexico,Galletas de avena,Snacks,6,MX$316.68,mx
+V01024,2026-11-17,México,Café molido 500g,Café,1,172.90,mxn
+V00283,16-11-2026,Colombia,Café en grano 1kg,Café,3,201600,col$
+V00472,2026-11-20,MX,Cápsulas x10,Café,6,MX$677.04,MXN
+V00159,17/11/2026,Costa Rica,Cápsulas x10,Café,5,15650,colones
+V00816,18/11/2026,Costa Rica,Termo 750ml,Accesorios,6,72720,₡
+V01228,2026-11-23,PA,Termo 750ml,Accesorios,3,72.00,USD
+V01251,2026-11-23,México,Molinillo manual,Accesorios,5,"$3,867.50",mx
+V00004,15/11/2026,Costa Rica,Café en grano 1kg,Café,5,42925,₡
+V01027,14/11/2026,CR,Cápsulas x10,Café,4,12520,colones
+V00697,08-11-2026,colombia,Termo 750ml,Accesorios,0,568800,COP
+V00742,2026-11-21,Panama,Café molido 500g,Café,4,38.00,USD
+V00756,25-11-2026,CO,Taza cerámica,Accesorios,0,94.800,pesos colombianos
+V00482,26/11/2026,costa rica,Molinillo manual,Accesorios,4,"₡85,840",₡
+V01491,2026-11-29,Panama,Molinillo manual,Accesorios,4,US$ 170.00,us
+V01247,20/11/2026,costa rica,Chocolate 70%,Snacks,2,"₡ 3,840",CRC 
+V00455,29/11/2026,CR,Galletas de avena,Snacks,5,"₡ 7,325",colones
+V00056,27-11-2026,colombia,Chocolate 70%,Snacks,3,45.000,COP
+V01428,11/04/2026,USA,Molinillo manual,Accesorios,3,$127.50,usd
+V01001,27/11/2026,costa rica,Molinillo manual,Accesorios,3,"₡ 64,380",CRC
+V01454,11/08/2026,US,Cápsulas x10,Café,1,US$ 6.20,dolares
+V00147,2026-11-05,Mexico,Prensa francesa,Accesorios,2,"MX$1,088.36",MX$
+V01094,11/11/2026,costa rica,Taza cerámica,Accesorios,1,"₡ 4,040",CRC 
+V00807,2026-11-17,México,Taza cerámica,Accesorios,3,MX$436.80,MX$
+V01369,2026-11-19,México,Café molido 500g,Café,0,518.70,MXN
+V00870,2026-11-21,MX,Prensa francesa,Accesorios,5,"$2,720.90",mx
+V00580,18-11-2026,colombia,Galletas de avena,Snacks,6,69.000,col$
+V00670,2026-11-30,México,Molinillo manual,Accesorios,4,"MX$3,094.00",mx
+V00819,10-11-2026,colombia,Termo 750ml,Accesorios,1,$94.800,pesos colombianos
+V00274,11/27/2026,Estados Unidos,Termo 750ml,Accesorios,5,120.00,usd
+V00652,29/11/2026,COSTA RICA ,Taza cerámica,Accesorios,3,12120,crc
+V00264,19/11/2026,costa rica,Café en grano 1kg,Café,3,"₡25,755",colones
+V00794,2026-11-19,Panamá,Chocolate 70%,Snacks,5,19.00,us
+V00197,23-11-2026,Colombia,Molinillo manual,Accesorios,1,$167.900,COP
+V00498,28/11/2026,Costa Rica,Filtros de papel x100,Accesorios,2,"₡ 4,340",crc
+V00950,2026-11-22,Panama,Taza cerámica,Accesorios,6,48.00,dolares
+V00771,24-11-2026,CO,Filtros de papel x100,Accesorios,6,$102.000,cop
+V00968,2026-11-02,PA,Molinillo manual,Accesorios,1,42.50,US$
+V00436,02/11/2026,Costa Rica,Taza cerámica,Accesorios,4,16160,crc
+V00808,2026-11-22,mexico,Café en grano 1kg,Café,5,1547.00,MXN
+V01127,11/28/2026,USA,Taza cerámica,Accesorios,3,24.00,usd
+V00965,10/11/2026,COSTA RICA ,Termo 750ml,Accesorios,2,"₡24,240",crc
+V00205,2026-11-28,México,Prensa francesa,Accesorios,2,1088.36,MXN
+V00706,2026-11-09,México,Taza cerámica,Accesorios,4,$582.40,mx
+V00327,2026-11-16,MX,Taza cerámica,Accesorios,5,728.00,mx
+V00978,11/04/2026,USA,Filtros de papel x100,Accesorios,4,$17.20,USD
+V00011,04/11/2026,Costa Rica,Taza cerámica,Accesorios,2,"₡8,080",₡
+V00767,2026-11-28,mexico,Termo 750ml,Accesorios,4,1747.20,mxn
+V01138,01/11/2026,COSTA RICA ,Café en grano 1kg,Café,6,"₡ 51,510",colones
+V00316,2026-11-03,Panama,Molinillo manual,Accesorios,3,US$ 127.50,$
+V00502,27/11/2026,costa rica,Café en grano 1kg,Café,4,34340,CRC 
+V00185,2026-11-03,Mexico,Café en grano 1kg,Café,4,1237.60,MX$
+V00895,30/11/2026,Costa Rica,Filtros de papel x100,Accesorios,2,"₡4,340",₡
+V00417,01/11/2026,Costa Rica,Chocolate 70%,Snacks,5,"₡9,600",CRC 
+V00484,2026-11-18,Panamá,Cápsulas x10,Café,4,US$ 24.80,usd
+V00379,2026-11-04,Mexico,Filtros de papel x100,Accesorios,6,469.56,MX$
+V00165,2026-11-13,Panamá,Galletas de avena,Snacks,1,2.90,dolares
+V00630,02-11-2026,colombia,Cápsulas x10,Café,1,24500,
+V00618,2026-11-13,mexico,Filtros de papel x100,Accesorios,3,234.78,mxn
+V00353,11/11/2026,Estados Unidos,Molinillo manual,Accesorios,4,$170.00,us
+V00411,2026-11-19,Panamá,Taza cerámica,Accesorios,3,24.00,US$
+V00303,2026-11-17,Panamá,Cápsulas x10,Café,1,6.20,usd
+V01423,11/04/2026,US,Termo 750ml,Accesorios,5,US$ 120.00,us
+V00002,02/11/2026,Costa Rica,Cápsulas x10,Café,1,3130,₡
+V00944,25-11-2026,CO,Filtros de papel x100,Accesorios,1,17.000,pesos colombianos
+V00339,2026-11-24,México,Café molido 500g,Café,5,MX$864.50,MXN
+V00811,2026-11-28,México,Chocolate 70%,Snacks,1,69.16,MX$
+V00940,27/11/2026,,Termo 750ml,Accesorios,4,"₡48,480",$
+V00709,02/11/2026,CR,Prensa francesa,Accesorios,1,15100,colones
+V00290,17/11/2026,Costa Rica,Galletas de avena,Snacks,5,7325,crc
+V00634,25/11/2026,CR,Filtros de papel x100,Accesorios,5,"₡10,850",CRC
+V01444,19-11-2026,Colombia,Filtros de papel x100,Accesorios,6,$102.000,cop
+V00111,2026-11-30,PA,Chocolate 70%,Snacks,6,$22.80,USD
+V00683,07/11/2026,costa rica,Molinillo manual,Accesorios,3,64380,₡
+V01359,2026-11-13,PA,Galletas de avena,Snacks,1,$2.90,US$
+V00267,05-11-2026,CO,Cápsulas x10,Café,6,147000,pesos colombianos
+V00286,11/27/2026,US,Prensa francesa,Accesorios,5,$149.50,USD
+V01164,2026-11-11,MX,Taza cerámica,Accesorios,2,MX$291.20,mxn
+V00407,06/11/2026,CR,Chocolate 70%,Snacks,5,"₡9,600",crc
+V01074,14/11/2026,COSTA RICA ,Termo 750ml,Accesorios,6,"₡72,720",CRC
+V01223,30-11-2026,colombia,Cápsulas x10,Café,4,98000,cop
+V00616,2026-11-06,MX,Filtros de papel x100,Accesorios,3,$234.78,MX$
+V00341,2026-11-21,Panama,Café molido 500g,Café,1,9.50,US$
+V01049,11/27/2026,USA,Galletas de avena,Snacks,3,$8.70,USD
+V00336,2026-11-03,Panamá,Café molido 500g,Café,3,US$ 28.50,US$
+V00059,04/11/2026,Costa Rica,Cápsulas x10,Café,1,3130,colones
+V01215,19-11-2026,Colombia,Molinillo manual,Accesorios,2,335800,
+V00821,2026-11-16,Panama,Café en grano 1kg,Café,5,85.00,dolares
+V01183,19/11/2026,CR,Cápsulas x10,Café,1,N/A,colones
+V00552,04-11-2026,colombia,Café en grano 1kg,Café,5,336.000,cop
+V00873,23/11/2026,CR,Termo 750ml,Accesorios,5,60600,CRC 
+V00863,29-11-2026,Colombia,Cápsulas x10,Café,4,98000,pesos colombianos
+V00221,11/08/2026,US,Chocolate 70%,Snacks,1,$3.80,usd
+V01039,21/11/2026,CR,Cápsulas x10,Café,1,3130,₡
+V00480,2026-11-25,Panamá,Termo 750ml,Accesorios,6,$144.00,US$
+V00083,02-11-2026,CO,Prensa francesa,Accesorios,4,472400,pesos colombianos
+V00615,2026-11-07,mexico,Prensa francesa,Accesorios,4,2176.72,MX$
+V00822,2026-11-14,mexico,Prensa francesa,Accesorios,6,"$3,265.08",mx
+V00989,12-11-2026,colombia,Filtros de papel x100,Accesorios,0,51.000,pesos colombianos
+V00692,2026-11-29,México,Galletas de avena,Snacks,4,211.12,
+V01231,,Colombia,Chocolate 70%,Snacks,6,90.000,pesos colombianos
+V00765,2026-11-15,Mexico,Taza cerámica,Accesorios,6,$873.60,mx
+V00518,14/11/2026,costa rica,Chocolate 70%,Snacks,6,11520,CRC 
+V00499,2026-11-16,mexico,Café molido 500g,Café,2,MX$345.80,mx
+V00970,11/02/2026,USA,Termo 750ml,Accesorios,4,96.00,usd
+V00818,18/11/2026,CR,Termo 750ml,Accesorios,2,"₡24,240",₡
+V00891,11-11-2026,CO,Galletas de avena,Snacks,3,$34.500,col$
+V01180,2026-11-21,MX,Molinillo manual,Accesorios,6,4641.00,mxn
+V01216,2026-11-10,Panama,Café molido 500g,Café,5,47.50,US$
+V00935,2026-11-12,Mexico,Café en grano 1kg,Café,2,$618.80,mx
+V01263,10/11/2026,Costa Rica,Prensa francesa,Accesorios,4,"₡60,400",₡
+V00900,10-11-2026,CO,Molinillo manual,Accesorios,6,1.007.400,pesos colombianos
+V00045,21/11/2026,Costa Rica,Galletas de avena,Snacks,4,"₡5,860",CRC
+V01432,2026-11-09,MX,Termo 750ml,Accesorios,2,MX$873.60,mx
+V01120,2026-11-13,PA,Taza cerámica,Accesorios,4,32.00,US$
+V01478,06/11/2026,COSTA RICA ,Chocolate 70%,Snacks,6,"₡ 11,520",crc
+V00334,29/11/2026,Costa Rica,Molinillo manual,Accesorios,5,"₡107,300",crc
+V00628,20/11/2026,Costa Rica,Galletas de avena,Snacks,1,1465,CRC 
+V00734,18/11/2026,COSTA RICA ,Molinillo manual,Accesorios,1,21460,bitcoin
+V00384,2026-11-17,Mexico,Chocolate 70%,Snacks,6,414.96,MX$
+V00206,26/11/2026,COSTA RICA ,Taza cerámica,Accesorios,4,16160,CRC 
+V01327,2026-11-05,Mexico,Taza cerámica,Accesorios,1,MX$145.60,
+V00690,05-11-2026,colombia,Café molido 500g,Café,1,37500,$
+V00686,2026-11-28,México,Prensa francesa,Accesorios,1,MX$544.18,MX$
+V01431,2026-11-01,PA,Molinillo manual,Accesorios,2,85.00,us
+V00864,11/16/2026,Estados Unidos,Café en grano 1kg,Café,5,85.00,US$
+V00326,16-11-2026,colombia,Café molido 500g,Café,6,225000,COP
+V00017,10/11/2026,costa rica,Cápsulas x10,Café,2,"₡6,260",₡
+V00735,06-11-2026,Colombia,Chocolate 70%,Snacks,1,$15.000,pesos colombianos
+V01290,23-11-2026,CO,Chocolate 70%,Snacks,5,75000,cop
+V00215,11/04/2026,US,Café molido 500g,Café,6,57.00,US$
+V00661,06-11-2026,CO,Prensa francesa,Accesorios,1,118100,COP
+V00070,11/11/2026,CR,Prensa francesa,Accesorios,5,75500,crc
+V01206,2026-11-23,MX,Cápsulas x10,Café,5,$564.20,mx
+V01434,06-11-2026,colombia,Taza cerámica,Accesorios,6,$189.600,COP
+V00774,15-11-2026,CO,Termo 750ml,Accesorios,2,189.600,pesos colombianos
+V01155,26-11-2026,Colombia,Galletas de avena,Snacks,2,23000,col$
+V00763,2026-11-29,Panamá,Taza cerámica,Accesorios,1,$8.00,US$
+V00662,2026-11-07,Mexico,Chocolate 70%,Snacks,3,MX$207.48,mx
+V01202,12/11/2026,COSTA RICA ,Termo 750ml,Accesorios,5,"₡ 60,600",crc
+V00957,19/11/2026,COSTA RICA ,Termo 750ml,Accesorios,6,72720,₡
+V00287,2026-11-22,Panamá,Molinillo manual,Accesorios,5,212.50,dolares
+V00974,11/24/2026,USA,Taza cerámica,Accesorios,4,32.00,dolares
+V00382,2026-11-27,México,Chocolate 70%,Snacks,3,MX$207.48,mx
+V01466,2026-11-25,MX,Filtros de papel x100,Accesorios,2,$156.52,mx
+V01349,2026-11-07,México,Taza cerámica,Accesorios,1,MX$145.60,mxn
+V01059,04-11-2026,Colombia,Chocolate 70%,Snacks,4,60.000,cop
+V00237,2026-11-25,PA,Galletas de avena,Snacks,1,2.90,US$
+V00065,2026-11-09,Panamá,Taza cerámica,Accesorios,1,8.00,us
+V00535,22-11-2026,Colombia,Taza cerámica,Accesorios,4,$126.400,col$
+V00958,2026-11-30,México,Cápsulas x10,Café,2,MX$225.68,mx
+V00447,29-11-2026,CO,Galletas de avena,Snacks,2,23.000,pesos colombianos
+V00529,24/11/2026,CR,Café molido 500g,Café,2,9600,crc
+V01457,2026-11-23,mexico,Cápsulas x10,Café,2,225.68,mxn
+V01052,2026-11-21,PA,Prensa francesa,Accesorios,6,179.40,us
+V00561,2026-11-22,mexico,Termo 750ml,Accesorios,6,"$2,620.80",mxn
+V00551,25-11-2026,colombia,Chocolate 70%,Snacks,2,$30.000,col$
+V01130,26/11/2026,costa rica,Taza cerámica,Accesorios,5,20200,colones
+V01032,13/11/2026,Costa Rica,Café en grano 1kg,Café,1,"₡ 8,585",CRC 
+V01433,15-11-2026,colombia,Termo 750ml,Accesorios,4,379.200,$
+V00701,24-11-2026,CO,Galletas de avena,Snacks,3,34500,cop
+V00425,2026-11-19,Mexico,Galletas de avena,Snacks,3,$158.34,MXN
+V00592,13/11/2026,CR,Chocolate 70%,Snacks,6,11520,CRC 
+V01397,01-11-2026,CO,Cápsulas x10,Café,4,$98.000,COP
+V01324,2026-11-06,México,Cápsulas x10,Café,4,$451.36,MX$
+V00711,16-11-2026,colombia,Prensa francesa,Accesorios,2,236.200,col$
+V00889,2026-11-06,MX,Prensa francesa,Accesorios,2,1088.36,mxn
+V01439,2026-11-27,mexico,Chocolate 70%,Snacks,3,$207.48,mx
+V00432,2026-11-21,mexico,Cápsulas x10,Café,3,MX$338.52,mx
+V01165,26-11-2026,Colombia,Taza cerámica,Accesorios,5,158.000,pesos colombianos
+V01102,15/11/2026,Costa Rica,Chocolate 70%,Snacks,0,5760,CRC 
+V00319,21/11/2026,costa rica,Termo 750ml,Accesorios,3,36360,colones
+V00790,2026-11-16,MX,Cápsulas x10,Café,2,MX$225.68,mxn
+V01199,11/27/2026,Estados Unidos,Taza cerámica,Accesorios,3,$24.00,$
+V00076,2026-11-17,MX,Molinillo manual,Accesorios,1,MX$773.50,mxn
+V00350,2026-11-21,Mexico,Taza cerámica,Accesorios,4,$582.40,MXN
+V01408,28-11-2026,CO,Filtros de papel x100,Accesorios,2,34000,pesos colombianos
+V01293,11/14/2026,Estados Unidos,Chocolate 70%,Snacks,3,11.40,usd
+V00921,01-11-2026,Colombia,Termo 750ml,Accesorios,2,$189.600,cop
+V01072,2026-11-15,México,Chocolate 70%,Snacks,3,$207.48,MXN
+V01315,27/11/2026,CR,Taza cerámica,Accesorios,5,20200,CRC 
+V00715,2026-11-21,mexico,Galletas de avena,Snacks,4,MX$211.12,mxn
+V00745,03/11/2026,costa rica,Taza cerámica,Accesorios,4,"₡ 16,160",colones
+V01186,19/11/2026,COSTA RICA ,Prensa francesa,Accesorios,6,"₡ 90,600",CRC
+V00728,25/11/2026,COSTA RICA ,Termo 750ml,Accesorios,1,"₡ 12,120",CRC
+V01004,11/23/2026,Estados Unidos,Filtros de papel x100,Accesorios,5,US$ 21.50,dolares
+V00190,2026-11-29,MX,Café molido 500g,Café,1,172.90,MXN
+V00542,11/12/2026,Estados Unidos,Cápsulas x10,Café,6,37.20,US$
+V00901,11/13/2026,USA,Café molido 500g,Café,4,,us
+V01429,17/11/2026,Costa Rica,Prensa francesa,Accesorios,1,"₡ 15,100",CRC
+V00532,18-11-2026,CO,Termo 750ml,Accesorios,2,$189.600,pesos colombianos
+V00605,25-11-2026,CO,Taza cerámica,Accesorios,1,31600,
+V00363,01-11-2026,Colombia,Cápsulas x10,Café,5,122.500,COP
+V00409,21-11-2026,colombia,Café en grano 1kg,Café,6,$403.200,col$
+V00559,2026-11-24,Panamá,Taza cerámica,Accesorios,5,40.00,dolares
+V00386,29/11/2026,CR,Filtros de papel x100,Accesorios,1,"₡2,170",CRC
+V00463,25/11/2026,COSTA RICA ,Taza cerámica,Accesorios,4,"₡ 16,160",CRC 
+V00848,2026-11-22,mexico,Termo 750ml,Accesorios,2,873.60,mxn
+V00647,2026-11-15,PA,Filtros de papel x100,Accesorios,6,US$ 25.80,dolares
+V01158,13/11/2026,Costa Rica,Chocolate 70%,Snacks,6,"₡ 11,520",CRC
+V00288,02/11/2026,COSTA RICA ,Filtros de papel x100,Accesorios,5,"₡ 10,850",colones
+V00572,2026-11-20,mexico,Prensa francesa,Accesorios,1,$544.18,mx
+V00365,2026-11-17,mexico,Taza cerámica,Accesorios,5,$728.00,
+V00588,20-11-2026,colombia,Cápsulas x10,Café,6,$147.000,COP
+V01446,2026-11-04,PA,Café en grano 1kg,Café,4,68.00,usd
+V00777,11/01/2026,US,Termo 750ml,Accesorios,4,96.00,usd
+V00110,11/15/2026,USA,Cápsulas x10,Café,6,37.20,usd
+V00636,20/11/2026,CR,Café molido 500g,Café,1,"₡ 4,800",CRC 
+V00272,09/11/2026,CR,Café en grano 1kg,Café,6,51510,colones
+V00392,14-11-2026,CO,Molinillo manual,Accesorios,5,$839.500,cop
+V01316,12/11/2026,costa rica,Molinillo manual,Accesorios,1,21460,CRC 
+V01395,2026-11-30,PA,Galletas de avena,Snacks,4,11.60,USD
+V00631,11/11/2026,US,Café en grano 1kg,Café,1,17.00,usd
+V00506,10-11-2026,CO,Termo 750ml,Accesorios,6,568800,col$
+V01484,10-11-2026,Colombia,Molinillo manual,Accesorios,4,671600,col$
+V00167,08/11/2026,Costa Rica,Prensa francesa,Accesorios,1,"₡15,100",CRC 
+V00943,2026-11-18,PA,Galletas de avena,Snacks,4,11.60,usd
+V00768,29-11-2026,CO,Prensa francesa,Accesorios,5,590500,cop
+V01307,06-11-2026,colombia,Galletas de avena,Snacks,3,$34.500,COP
+V00446,02-11-2026,colombia,Cápsulas x10,Café,5,122500,COP
+V00022,25-11-2026,colombia,Galletas de avena,Snacks,4,$46.000,col$
+V00347,11/02/2026,US,Chocolate 70%,Snacks,4,15.20,us
+V00042,16/11/2026,costa rica,Café molido 500g,Café,3,14400,CRC 
+V01284,11/11/2026,COSTA RICA ,Filtros de papel x100,Accesorios,5,"₡10,850",CRC
+V01211,22/11/2026,COSTA RICA ,Cápsulas x10,Café,5,"₡ 15,650",₡
+V00651,23/11/2026,CR,Molinillo manual,Accesorios,6,"₡128,760",colones
+V00381,26-11-2026,Colombia,Cápsulas x10,Café,2,49000,col$
+V00955,2026-11-09,MX,Galletas de avena,Snacks,1,MX$52.78,MX$
+V01495,11/18/2026,USA,Cápsulas x10,Café,3,US$ 18.60,USD
+V00374,04-11-2026,CO,Prensa francesa,Accesorios,5,$590.500,cop
+V00186,2026-11-16,MX,Molinillo manual,Accesorios,5,"MX$3,867.50",MXN
+V00239,10-11-2026,CO,Termo 750ml,Accesorios,3,284400,col$
+V00181,11-11-2026,colombia,Prensa francesa,Accesorios,3,354300,COP
+V00949,11/06/2026,USA,Filtros de papel x100,Accesorios,6,US$ 25.80,US$
+V01160,20/11/2026,Costa Rica,Café en grano 1kg,Café,1,8585,crc
+V00177,24/11/2026,CR,Taza cerámica,Accesorios,3,12120,CRC
+V01427,06-11-2026,CO,Prensa francesa,Accesorios,1,118100,COP
