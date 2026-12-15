@@ -39,7 +39,7 @@ Tu trabajo: construir la canalización que extrae, limpia, convierte, agrega, ca
 
 ## Tipos de cambio
 
-- **MXN:** se obtiene de la API de [Frankfurter](https://www.frankfurter.app) (gratuita, sin registro). Ejemplo: `https://api.frankfurter.app/latest?from=USD`. Ojo con la dirección de la tasa.
+- **MXN:** se obtiene de la API de [Frankfurter](https://www.frankfurter.app) (gratuita, sin registro). Ejemplo: `https://api.frankfurter.dev/v2/rates`. Ojo con la dirección de la tasa.
 - **CRC y COP:** comprueba si la API los trae. Si no, usa `tasas_respaldo.csv`.
 - **Si la API falla** (caída, sin internet), la canalización no se detiene: usa la tasa de respaldo de MXN y deja un `WARNING` en el log.
 
