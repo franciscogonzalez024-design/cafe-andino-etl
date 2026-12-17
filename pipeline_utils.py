@@ -15,66 +15,93 @@ def extract_ventas(ruta):
     # 1. leer con dtype=str y keep_default_na=False
     # 2. registrar con logger.info cuántas filas y columnas se leyeron
     # 3. devolver el DataFrame
+    try:
+         
+        ventas=pd.read_csv(ruta,dtype=str,keep_default_na=False)
 
-    ventas=pd.read_csv(ruta,dtype=str,keep_default_na=False)
-
-    logger.info(f"Cantidad de filas: {ventas.shape[0]}  "
-                f"Cantidad de columnas: {ventas.shape[1]}"
-                )
+        logger.info(f"Cantidad de filas: {ventas.shape[0]}  "
+                    f"Cantidad de columnas: {ventas.shape[1]}"
+                    )
+    except FileNotFoundError as e: 
+         logger.error(f"Origen no disponible {e}")
 
     return ventas 
 
-def extract_tasas(url,monedas):
-    """Obtiene las tasas de cada moneda a USD desde la API.
+def _leer_respaldo(ruta,monedas):
+    respaldo = pd.read_csv(ruta)
+    respaldo = respaldo.rename(columns={"fecha_publicacion":"fecha_tasa"})
+    respaldo ["fuente"] ="respaldo"
+    respaldo = respaldo[respaldo["moneda"].isin(monedas)]
+    return respaldo[["moneda", "usd_por_unidad", "fecha_tasa", "fuente"]]
+def extract_tasas(url,monedas,ruta_respaldo):
+    """Obtiene las tasas de cada moneda a USD.
 
-    Recibe: URL del endpoint /v2/rates y lista de monedas, ej. ["MXN", "CRC", "COP"].
-    Devuelve: DataFrame con columnas moneda, usd_por_unidad, fecha_tasa, fuente.
-              Incluye USD con tasa 1.0.
-    Etapa 2: si la API falla, usar tasas_respaldo.csv y registrar un warning.
+    Recibe: URL del endpoint /v2/rates, lista de monedas y ruta del CSV de respaldo.
+    Devuelve: DataFrame con moneda, usd_por_unidad, fecha_tasa y fuente (api, respaldo o fija).
+            Incluye USD con tasa 1.0.
+    Errores:
+    - Timeout, sin conexión o 5xx: usa el respaldo y registra un warning.
+    - 4xx (solicitud inválida): registra un error y detiene.
+    - Monedas que la API no devuelve: se completan desde el respaldo.
+    - Si alguna moneda queda sin tasa: ValueError.
     """
-    # 1. requests.get con params base=USD y quotes=monedas separadas por coma
-    #    (pista: ",".join(monedas)) y timeout
-    # 2. raise_for_status()
-    # 3. pasar el JSON a DataFrame
-    # 4. calcular usd_por_unidad = 1 / rate
-    # 5. renombrar y quedarte con las columnas del contrato; agregar fuente = "api"
-    # 6. agregar la fila de USD
-    # 7. logger.info con cada moneda, su tasa y su fecha
-    # 8. devolver el DataFrame
-
+    monedas = [m.strip().upper() for m in monedas]
     quotes_str =",".join(monedas)
-    respuesta = requests.get(url,params={"base":"USD","quotes":quotes_str},timeout=10)
+    columnas_contrato=["moneda", "usd_por_unidad", "fecha_tasa", "fuente"]
+    tasas = pd.DataFrame(columns=columnas_contrato)
+    try:
+        respuesta = requests.get(url,params={"base":"USD","quotes":quotes_str},timeout=10)
+        respuesta.raise_for_status()
+        datos = respuesta.json()
 
-    respuesta.raise_for_status()
+        if datos:
+            tasas=pd.DataFrame(datos)
 
-    datos = respuesta.json()
+            tasas["usd_por_unidad"]=1/tasas["rate"]
 
-    tasas=pd.DataFrame(datos)
+            tasas["fuente"]="api"
 
-    tasas["usd_por_unidad"]=1/tasas["rate"]
+            tasas = tasas.rename(columns=
+                {
+                    "date":"fecha_tasa",
+                    "quote":"moneda"
+                }
+                )
+            tasas = tasas[columnas_contrato]
 
-    tasas["fuente"]="api"
+        faltantes = set(monedas) - set(tasas["moneda"])
+        if faltantes: 
+                    logger.warning(f"Monedas no devueltas por la API {list(faltantes)}; buscando en respaldo")
+                    df_faltantes = _leer_respaldo(ruta_respaldo,list(faltantes))
+                    tasas = pd.concat([tasas,df_faltantes],ignore_index=True)
 
-    tasas = tasas.rename(columns=
-        {
-            "date":"fecha_tasa",
-            "quote":"moneda"
-        }
-        )
+    except requests.HTTPError as e: 
+            codigo = e.response.status_code
+            if 400 <= codigo < 500:
+                logger.error(f"La API rechazó la solicitud ({codigo}): {e.response.text}")
+                raise
+            logger.warning(f"Error del servidor de la API ({codigo}); se usa el respaldo")
+            tasas = _leer_respaldo(ruta_respaldo, monedas)
 
-    tasas = tasas[["moneda", "usd_por_unidad", "fecha_tasa", "fuente"]]
+    except (requests.Timeout, requests.ConnectionError) as e:
+            logger.warning(f"API no disponible ({type(e).__name__}); se usa el respaldo")
+            tasas = _leer_respaldo(ruta_respaldo, monedas)
+ 
 
 
     fila_usd = pd.DataFrame(
             [["USD", 1.0, None, "fija"]],
-            columns=["moneda", "usd_por_unidad", "fecha_tasa", "fuente"]
+            columns=columnas_contrato
             )
 
     tasas = pd.concat([tasas, fila_usd], ignore_index=True)
 
+    sin_tasa = set(monedas) - set(tasas["moneda"])
+    if sin_tasa:
+        raise ValueError(f"No hay tasa para {sorted(sin_tasa)} ni en la API ni en el respaldo")
 
-    for cod_moneda,tasa,fecha in zip(tasas["moneda"],tasas["usd_por_unidad"],tasas["fecha_tasa"]):
-        logger.info(f"Moneda:{cod_moneda:<4}| Tasa:{tasa:.6f}| Fecha:{fecha}")
+    for cod_moneda,tasa,fecha,fuente in zip(tasas["moneda"],tasas["usd_por_unidad"],tasas["fecha_tasa"],tasas["fuente"]):
+        logger.info(f"Moneda:{cod_moneda:<4}| Tasa:{tasa:.6f}| Fecha:{fecha or "-":<12} | Fuente:{fuente}")
 
     return tasas
 
