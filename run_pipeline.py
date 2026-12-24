@@ -1,7 +1,7 @@
 
 import logging 
 
-from pipeline_utils import extract_ventas,extract_tasas,transform
+from pipeline_utils import extract_ventas,extract_tasas,transform,aggregate
 
 
 logger=logging.getLogger(__name__)
@@ -17,6 +17,8 @@ def main():
             "data/tasas_respaldo.csv")
 
         limpias,cuarentena = transform(ventas,tasas)
+        diarias =aggregate(limpias)
+
         logger.info("Canalizacion completada")
     except Exception: 
         logger.exception("La canalizacion falló")
