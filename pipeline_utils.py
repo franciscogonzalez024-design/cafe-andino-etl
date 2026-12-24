@@ -2,6 +2,8 @@ import logging
 import pandas as pd
 import requests
 import numpy as np
+from sqlalchemy.engine import Engine
+from datetime import date
 
 logger = logging.getLogger(__name__)
 
@@ -371,4 +373,39 @@ def aggregate(limpias: pd.DataFrame) -> pd.DataFrame:
         raise ValueError("El resumen diario no suma las mismas ventas que el detalle")
 
     logger.info(f"Agregacion completada: el resumen tiene un total de {len(diarias)} filas")
+
     return diarias 
+
+def load(limpias:pd.DataFrame,
+         diarias:pd.DataFrame,
+         cuarentena:pd.DataFrame,
+         engine:Engine,
+         ruta_cuarentena:str
+         )-> None:
+
+    """Carga las ventas limpias y agregadas en SQLite y exporta la cuarentena.
+
+        Usa if_exists="replace" en las tablas y sobrescribe el archivo de cuarentena
+        (mode="w") porque cada ejecución reprocesa la foto completa de los datos.
+        Así la canalización es idempotente: ejecutarla varias veces produce
+        exactamente las mismas filas sin duplicados.
+
+        Recibe:
+            limpias: DataFrame de ventas válidas.
+            diarias: DataFrame agregado por día y país.
+            cuarentena: DataFrame de filas rechazadas con la columna motivo.
+            engine: conexión SQLAlchemy a la base de destino.
+
+        La fecha cuarentena signficia la fecha de la ultia ejecucion que la aparto
+    """
+    with engine.begin() as conexion:
+        limpias.to_sql("ventas_limpias",conexion,if_exists="replace",index=False)
+        diarias.to_sql("ventas_diarias",conexion,if_exists="replace",index=False)
+
+    cuarentena_new = cuarentena.copy()
+    cuarentena_new["fecha_cuarentena"]= date.today().isoformat()
+    cuarentena_new.to_csv(ruta_cuarentena,index=False,mode="w")
+
+    logger.info(f"Cargadas {len(limpias)} filas en ventas_limpias")
+    logger.info(f"Cargadas {len(diarias)} filas en ventas_diarias")
+    logger.info(f"Cuarentena guardada en {ruta_cuarentena}: {len(cuarentena_new)}filas")
