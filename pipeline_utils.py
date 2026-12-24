@@ -106,7 +106,237 @@ def extract_tasas(url,monedas,ruta_respaldo):
     return tasas
 
 
+def _normalizar_pais(serie: pd.Series) -> pd.Series:
+    """Normaliza una Serie de países a código ISO de 2 letras.
+
+    Los valores vacíos o no reconocidos quedan como NaN para ir a cuarentena.
+    """
+    mapa_paises = {
+        "pa": "PA",
+        "panamá": "PA",
+        "panama": "PA",
+        "estados unidos": "US",
+        "us": "US",
+        "usa": "US",
+        "mexico": "MX",
+        "mx": "MX",
+        "méxico": "MX",
+        "colombia": "CO",
+        "co": "CO",
+        "costa rica": "CR",
+        "cr": "CR"
+    }
+
+    return serie.str.strip().str.lower().map(mapa_paises)
 
 
+def _normalizar_moneda(serie_moneda: pd.Series, serie_pais: pd.Series) -> pd.Series:
+    """Normaliza una Serie de monedas a monedas establecidas: CRC,MXN,COP,USD.
+       Los valos con "$" se coloca la moneda del pais.
+       Los valores vacios o no reconocidos quedan como NaN. 
+    """
+
+    mapa_monedas = {
+        "crc": "CRC",
+        "colones": "CRC",
+        "₡": "CRC",
+        "mx": "MXN",
+        "mxn": "MXN",
+        "mx$": "MXN",
+        "pesos colombianos": "COP",
+        "cop": "COP",
+        "col$": "COP",
+        "us$": "USD",
+        "usd": "USD",
+        "us": "USD",
+        "dolares": "USD"
+    }
+
+    mapa_pais = {
+        "CR": "CRC",
+        "CO": "COP",
+        "PA": "USD",
+        "US": "USD",
+        "MX": "MXN"
+    }
+    serie_limpia = serie_moneda.str.strip().str.lower()
+    resultado = serie_limpia.map(mapa_monedas)
+
+    sin_moneda = serie_limpia.isin(["$", ""])
+
+    resultado.loc[sin_moneda] = serie_pais.loc[sin_moneda].map(mapa_pais)
+
+    return resultado
 
 
+def _parsear_fecha(serie_fecha: pd.Series, serie_pais: pd.Series) -> pd.Series:
+    """Convierte las fechas de texto a tipo fecha según el formato de cada país.
+
+    Recibe: la columna de fechas (texto) y la de países ya normalizados (pais_std).
+    Devuelve: una Serie de tipo fecha. Quedan como NaT las fechas vacías,
+              las que no coinciden con el formato de su país y las filas sin país.
+    """
+
+    fecha_pais = {
+        "CR": "%d/%m/%Y",
+        "MX": "%Y-%m-%d",
+        "CO": "%d-%m-%Y",
+        "PA": "%Y-%m-%d",
+        "US": "%m/%d/%Y"
+    }
+
+    resultado = pd.Series(pd.NaT, index=serie_fecha.index,
+                          dtype="datetime64[ns]")
+    for pais, formato in fecha_pais.items():
+        mascara = serie_pais == pais
+        resultado.loc[mascara] = pd.to_datetime(
+            serie_fecha.loc[mascara],
+            format=formato,
+            errors="coerce"
+        )
+    no_interpretadas = resultado.isna() & (
+        serie_fecha.str.strip() != "") & serie_pais.notna()
+    if no_interpretadas.any():
+        logger.warning(
+            f"{no_interpretadas.sum()} fechas no coinciden con el formato de su país")
+    return resultado
+
+
+def _parsear_monto(serie_monto: pd.Series, serie_moneda: pd.Series) -> pd.Series:
+    """Convierte los montos de texto a número según las reglas de cada moneda.
+
+    Recibe: la columna de montos (texto) y la de monedas ya normalizadas (moneda_std).
+    Devuelve: una Serie numérica y una serie texto. Quedan como NaN los montos vacíos, "N/A",
+              los que no se pueden convertir y los de filas sin moneda reconocida.
+    """
+    regla_moneda = {
+        "CRC": r"[.,]",
+        "COP": r"[.,]",
+        "MXN": r",",
+        "USD": r","
+    }
+    texto = serie_monto.str.replace(r"[^\d.,]", "", regex=True)
+    resultado = pd.Series(np.nan, index=serie_monto.index, dtype="float64")
+
+    for moneda, patron in regla_moneda.items():
+        mascara = serie_moneda == moneda
+        texto[mascara] = texto[mascara].str.replace(patron, "", regex=True)
+        resultado[mascara] = pd.to_numeric(texto[mascara], errors="coerce")
+
+    no_interpretados = resultado.isna() & (texto != "") & serie_moneda.notna()
+    if no_interpretados.any():
+        logger.warning(
+            f"{no_interpretados.sum()} montos no se pudieron convertir")
+    return resultado,texto
+
+
+def _parsear_cantidad(serie_cantidad: pd.Series) -> pd.Series:
+    """Convierte la cantidad que viene en formato texto a entero
+
+    Recibe: La columna de cantidad (texto).
+    Devuelve: Una serie de numeros enteros.
+    Devuelve como NaN lo que no se pudo convertir 
+
+    """
+
+    texto = serie_cantidad.str.strip()
+    cantidad = pd.to_numeric(texto, errors="coerce").astype("Int64")
+    no_interpretadas = cantidad.isna() & (texto != "")
+
+    if no_interpretadas.any():
+        logger.warning(
+            f"{no_interpretadas.sum()} cantidades no se pudieron convertir")
+    return cantidad
+
+
+def transform(ventas: pd.DataFrame,tasas:pd.DataFrame):
+    """Limpia, normaliza, convierte y valida los datos crudos de ventas.
+
+    Elimina duplicados exactos, normaliza país y moneda, convierte fechas,
+    montos y cantidades a sus tipos correspondientes, y calcula el monto en USD
+    usando la tabla de tasas. Las filas que incumplen alguna regla se separan
+    en cuarentena registrando únicamente la primera causa detectada según
+    orden de prioridad: país, moneda, fecha, monto, cantidad y monto atípico
+    (> 5,000 USD).
+
+    Recibe:
+        ventas: DataFrame crudo con las ventas (columnas: venta_id, fecha,
+            pais, producto, categoria, cantidad, monto, moneda).
+        tasas: DataFrame con las tasas de cambio (columnas: moneda,
+            usd_por_unidad).
+
+    Devuelve:
+        Tupla (limpias, cuarentena):
+            - limpias: DataFrame con las filas válidas, columnas renombradas
+              (venta_id, fecha, pais, producto, categoria, cantidad, moneda,
+              monto_local, tasa_usd, monto_usd).
+            - cuarentena: DataFrame con las filas rechazadas en su formato
+              original más la columna ``motivo``.
+
+    Raises:
+        ValueError: Si la suma de filas limpias, en cuarentena y duplicadas
+            no coincide con el total de filas crudas de entrada.
+    """
+
+    filas_crudas = len(ventas)
+    df = ventas.drop_duplicates().copy()
+    duplicados = filas_crudas - len(df)
+    logger.info(f"Duplicados eliminados: {duplicados}; quedan {len(df)} filas")
+
+    df["pais_std"] = _normalizar_pais(df["pais"])
+    df["moneda_std"] = _normalizar_moneda(df["moneda"], df["pais_std"])
+    df["fecha_dt"] = _parsear_fecha(df["fecha"], df["pais_std"])
+    df["monto_local"],texto_monto = _parsear_monto(df["monto"], df["moneda_std"])
+    df["cantidad_num"] = _parsear_cantidad(df["cantidad"])
+    df["tasa_usd"] = df["moneda_std"].map(tasas.set_index("moneda")["usd_por_unidad"])
+    df["monto_usd"] = (df["monto_local"] * df["tasa_usd"]).round(2)
+    motivo = pd.Series("",index=df.index)
+    moneda_original = df["moneda"].str.strip()
+    fecha_original = df["fecha"].str.strip()
+    monto_original = texto_monto.str.strip()
+
+
+    #pais
+    motivo[df["pais_std"].isna() & (motivo=="")] = "pais no reconocido"
+
+    #moneda
+    motivo[(df["moneda_std"].isna()) & (~moneda_original.isin(["","$"])) & (motivo == "")] ="moneda no reconocida"
+    motivo[(df["moneda_std"].isna()) & (moneda_original.isin(["$",""])) & (motivo =="")] = "moneda no determinable"
+
+    #fecha
+    motivo [(df["fecha_dt"].isna()) & (fecha_original=="") & (motivo=="")] = "fecha faltante"
+    motivo[(df["fecha_dt"].isna())  &  (fecha_original != "") & (motivo =="")] = "fecha no interpretable"
+
+    #monto 
+    motivo[(df["monto_local"].isna()) & (monto_original =="" ) & (motivo =="")] = "monto faltante"
+    motivo[(df["monto_local"].isna()) & (monto_original != "") & (motivo == "")] = "monto no interpretable"
+
+    #cantidad 
+    motivo[((df["cantidad_num"].isna()) | (df["cantidad_num"]<= 0)) & (motivo=="")] = "cantidad inválida"
+
+    #monto atipico 
+    motivo[(df["monto_usd"] > 5000) & (motivo == "")] = "monto atípico"
+
+    es_valida = motivo == ""
+
+    
+    cuarentena = df.loc[~es_valida,
+                        ["venta_id","fecha","pais","producto","categoria","cantidad","monto","moneda"]].copy()
+    cuarentena["motivo"] = motivo
+
+    limpias = df.loc[es_valida,["venta_id","fecha_dt","pais_std","producto","categoria","cantidad_num","moneda_std","monto_local","tasa_usd","monto_usd"]].copy()
+    limpias = limpias.rename(columns={
+        "pais_std":"pais",
+        "moneda_std":"moneda",
+        "fecha_dt":"fecha",
+        "cantidad_num":"cantidad"
+    },errors="raise")
+
+    if len(limpias) + len(cuarentena) + duplicados != filas_crudas:
+        raise ValueError("Se perdieron filas en la transformación")
+    logger.info(f"Transformación completada: {len(limpias)} filas limpias")
+    if not cuarentena.empty:
+        logger.warning(f"{len(cuarentena)} filas en cuarentena")
+        for motivo_txt, n in cuarentena["motivo"].value_counts().items():
+            logger.warning(f"  {motivo_txt}: {n}")
+    return limpias,cuarentena
