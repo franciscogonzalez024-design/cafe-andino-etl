@@ -1,7 +1,7 @@
 
 import logging 
-
-from pipeline_utils import extract_ventas,extract_tasas,transform,aggregate
+from sqlalchemy import create_engine
+from pipeline_utils import extract_ventas,extract_tasas,transform,aggregate,load,validate
 
 
 logger=logging.getLogger(__name__)
@@ -18,7 +18,9 @@ def main():
 
         limpias,cuarentena = transform(ventas,tasas)
         diarias =aggregate(limpias)
-
+        engine = create_engine("sqlite:///ventas.db")
+        load(limpias,diarias,cuarentena,engine,"cuarentena.csv")
+        validate(limpias,diarias,engine)
         logger.info("Canalizacion completada")
     except Exception: 
         logger.exception("La canalizacion falló")
