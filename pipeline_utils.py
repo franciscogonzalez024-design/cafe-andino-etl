@@ -396,7 +396,7 @@ def load(limpias:pd.DataFrame,
             cuarentena: DataFrame de filas rechazadas con la columna motivo.
             engine: conexión SQLAlchemy a la base de destino.
 
-        La fecha cuarentena signficia la fecha de la ultia ejecucion que la aparto
+        La fecha cuarentena significa la fecha de la ultia ejecucion que la aparto
     """
     with engine.begin() as conexion:
         limpias.to_sql("ventas_limpias",conexion,if_exists="replace",index=False)
@@ -408,4 +408,34 @@ def load(limpias:pd.DataFrame,
 
     logger.info(f"Cargadas {len(limpias)} filas en ventas_limpias")
     logger.info(f"Cargadas {len(diarias)} filas en ventas_diarias")
-    logger.info(f"Cuarentena guardada en {ruta_cuarentena}: {len(cuarentena_new)}filas")
+    logger.info(f"Cuarentena guardada en {ruta_cuarentena}: {len(cuarentena_new)} filas")
+
+def validate (limpias:pd.DataFrame,diarias:pd.DataFrame,engine:Engine)->None: 
+    """Comprueba que lo cargado en la base coincide con lo transformado.
+
+    Valida conteos de filas en ventas_limpias y ventas_diarias, y que la suma
+    de monto_usd en la base coincida con la del DataFrame dentro de un margen
+    de 0.01 por posibles diferencias de punto flotante.
+
+    Lanza: ValueError si alguna validación no coincide.
+    """
+    n_limpias_db =pd.read_sql("select COUNT(*) as n FROM ventas_limpias",engine)["n"].iloc[0]
+    n_diarias_db = pd.read_sql("SELECT COUNT(*) as n FROM ventas_diarias",engine)["n"].iloc[0]
+    total_usd_db = pd.read_sql("SELECT SUM(monto_usd) as n FROM ventas_limpias",engine)["n"].iloc[0]
+
+    n_limpias_df = len(limpias)
+    n_diarias_df = len(diarias)
+    total_usd_df = limpias["monto_usd"].sum()
+
+    if n_limpias_db != n_limpias_df: 
+        raise ValueError (f"Total de filas distintas en ventas_limpias: base={n_limpias_db}, df={n_limpias_df}")
+    if n_diarias_db != n_diarias_df:
+        raise ValueError(f"Total de filas distintas en ventas_diarias: base={n_diarias_db}, df={n_diarias_df}")
+    if abs(total_usd_df-total_usd_db) >= 0.01:
+        raise ValueError(f"Total USD distinto en ventas_limpias: base={total_usd_db:.2f}, df={total_usd_df:.2f}")
+    logger.info(
+    f"Validación OK | ventas_limpias: {n_limpias_db} | "
+    f"ventas_diarias: {n_diarias_db} | total_usd: {total_usd_db:.2f}"
+    )
+
+
