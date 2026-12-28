@@ -303,7 +303,7 @@ def transform(ventas: pd.DataFrame,tasas:pd.DataFrame):
     motivo = pd.Series("",index=df.index)
     moneda_original = df["moneda"].str.strip()
     fecha_original = df["fecha"].str.strip()
-    monto_original = texto_monto.str.strip()
+    monto_original = df["monto"]
 
 
     #pais

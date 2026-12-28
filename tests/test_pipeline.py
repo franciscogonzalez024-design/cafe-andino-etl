@@ -1,11 +1,15 @@
 import pandas as pd 
 import pytest
+from sqlalchemy import create_engine
 from pipeline_utils import     (_parsear_cantidad,
     _normalizar_moneda,
     _normalizar_pais,
     _parsear_fecha,
     _parsear_monto,
-    transform
+    transform,
+    aggregate,
+    validate,
+    load
 )
 
 def test_normalizar_pais():
@@ -158,3 +162,66 @@ def test_transform_conversion_monto_usd(ventas_crudas, tasas):
     assert montos["V_OK_MX"] == pytest.approx(60.0)   # 1,200.00 MXN * 0.05
     assert montos["V_OK_CO"] == pytest.approx(25.0)   # 100,000 COP * 0.00025
 
+@pytest.fixture
+def resultado(ventas_crudas, tasas):
+    limpias, cuarentena = transform(ventas_crudas, tasas)
+    diarias = aggregate(limpias)
+    return limpias, diarias, cuarentena
+
+
+@pytest.fixture
+def engine(tmp_path):
+    return create_engine(f"sqlite:///{tmp_path / 'test.db'}")
+
+
+@pytest.fixture
+def ruta_cuarentena(tmp_path):
+    return tmp_path / "cuarentena.csv"
+
+
+def test_load_es_idempotente(resultado, engine, ruta_cuarentena):
+    limpias, diarias, cuarentena = resultado
+
+    load(limpias, diarias, cuarentena, engine, ruta_cuarentena)
+    n_limpias_1 = pd.read_sql("SELECT COUNT(*) AS n FROM ventas_limpias", engine)["n"].iloc[0]
+    n_diarias_1 = pd.read_sql("SELECT COUNT(*) AS n FROM ventas_diarias", engine)["n"].iloc[0]
+
+    load(limpias, diarias, cuarentena, engine, ruta_cuarentena)  # segunda carga
+    n_limpias_2 = pd.read_sql("SELECT COUNT(*) AS n FROM ventas_limpias", engine)["n"].iloc[0]
+    n_diarias_2 = pd.read_sql("SELECT COUNT(*) AS n FROM ventas_diarias", engine)["n"].iloc[0]
+
+    assert n_limpias_1 == len(limpias)
+    assert n_limpias_2 == n_limpias_1
+    assert n_diarias_1 == len(diarias)
+    assert n_diarias_2 == n_diarias_1
+
+
+def test_validate_pasa_con_datos_correctos(resultado, engine, ruta_cuarentena):
+    limpias, diarias, cuarentena = resultado
+    load(limpias, diarias, cuarentena, engine, ruta_cuarentena)
+
+    validate(limpias, diarias, engine)
+
+
+def test_validate_falla_si_datos_no_coinciden(resultado, engine, ruta_cuarentena):
+    limpias, diarias, cuarentena = resultado
+    load(limpias, diarias, cuarentena, engine, ruta_cuarentena)
+
+    with pytest.raises(ValueError):
+        validate(limpias.iloc[:-1], diarias, engine)
+
+    with pytest.raises(ValueError):
+        validate(limpias, diarias.head(1), engine)
+
+
+def test_load_cuarentena_csv_tras_dos_cargas(resultado, engine, ruta_cuarentena):
+    limpias, diarias, cuarentena = resultado
+
+    load(limpias, diarias, cuarentena, engine, ruta_cuarentena)
+    load(limpias, diarias, cuarentena, engine, ruta_cuarentena)
+
+    assert ruta_cuarentena.exists()
+    df_cuarentena = pd.read_csv(ruta_cuarentena)
+
+    assert len(df_cuarentena) == 6
+    assert "fecha_cuarentena" in df_cuarentena.columns
