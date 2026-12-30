@@ -101,3 +101,44 @@ Cuando termines la etapa 5, compara estos números con la solución de referenci
 - Número de filas en `ventas_diarias`.
 
 Primer punto de control: el archivo crudo tiene **1,525 filas**.
+
+## Ejecución programada
+
+La canalización ETL corre todos los días de forma automática con el **Programador de tareas de Windows**.
+
+### Configuración de la tarea
+
+| Campo | Valor |
+|---|---|
+| Nombre | `Cafe Andino - ETL` |
+| Frecuencia | Diaria, a las 1:30 |
+| Programa | `C:\proyectos\cafe-andino\.venv\Scripts\python.exe` |
+| Argumentos | `run_pipeline.py` |
+| Iniciar en | `C:\proyectos\cafe-andino` |
+| Cuenta | Solo cuando el usuario ha iniciado sesión |
+| Si no corre a su hora | Se ejecuta lo antes posible |
+| Si falla | Reintenta cada 5 minutos, hasta 3 veces |
+
+Notas sobre la configuración:
+
+- **Programa:** se usa el `python.exe` del entorno virtual, no el Python global. La tarea no activa el entorno, así que necesita el ejecutable que ya tiene instaladas las dependencias.
+- **Iniciar en es obligatorio.** El código usa rutas relativas (`data/ventas_tienda.csv`, `ventas.db`, `pipeline.log`), que se resuelven desde la carpeta de inicio. Si este campo queda vacío, la tarea arranca desde `C:\Windows\System32` y la canalización falla porque no encuentra sus archivos.
+- **Reintentos:** el Programador detecta los fallos por el código de salida de Python. `main()` registra el error con `logger.exception` y lo relanza con `raise`, lo que hace que Python termine con código 1 y la tarea se marque como fallida.
+
+### Cómo comprobar una ejecución
+
+- En el Programador de tareas, la columna **Resultado de la última ejecución**:
+  - `0x0`: la canalización terminó correctamente.
+  - `0x1`: terminó con error.
+- En `pipeline.log`, cada ejecución empieza con `Inicio de canalizacion` y, si terminó bien, cierra con `Canalizacion completada`. Si falta esa última línea, el `ERROR` y su traceback indican qué falló.
+
+### Limitaciones
+
+Esta programación es la forma más simple de orquestar la canalización, y tiene límites conocidos:
+
+- **No avisa si falla:** hay que revisar el log o el Programador para enterarse.
+- **Depende de la computadora:** solo corre si está encendida y con la sesión iniciada.
+- **Reintenta todo desde el principio**, no solo el paso que falló.
+- **No guarda un historial** fácil de consultar de las ejecuciones pasadas.
+
+Un orquestador como Airflow, Prefect o Dagster resolvería estos puntos: corre en un servidor siempre encendido, envía alertas, reintenta cada paso por separado y muestra el historial en una interfaz web.
